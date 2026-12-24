@@ -1,0 +1,335 @@
+fiscal_year,department_code,department,org_group,budget,actual,variance,variance_pct,variance_flag
+2019,DPH,DPH Public Health,Community Health,733258319.00,805892479.78,72634160.78,0.099057,Over budget
+2019,CRT,CRT Superior Court,Public Protection,31558577.00,48632065.40,17073488.40,0.541009,Over budget
+2019,FIR,FIR Fire Department,Public Protection,357171430.00,371028220.76,13856790.76,0.038796,Within tolerance
+2019,WAR,WAR War Memorial,Culture & Recreation,9281585.00,-600.00,-9282185.00,-1.000065,Under budget
+2019,HSA,HSA Human Services Agency,Human Welfare & Neighborhood Development,801967615.00,795090960.55,-6876654.45,-0.008575,Within tolerance
+2019,SHF,SHF Sheriff,Public Protection,212215217.00,206584764.14,-5630452.86,-0.026532,Within tolerance
+2019,CAT,CAT City Attorney,General Administration & Finance,78168917.00,83747900.94,5578983.94,0.071371,Over budget
+2019,GEN,GEN General City - Unallocated,General City Responsibilities,140315533.00,145139731.62,4824198.62,0.034381,Within tolerance
+2019,JUV,JUV Juvenile Probation,Public Protection,31536388.00,27717868.50,-3818519.50,-0.121083,Under budget
+2019,CHF,CHF Children;Youth & Families,Human Welfare & Neighborhood Development,5897015.00,9643773.07,3746758.07,0.635365,Over budget
+2019,TTX,TTX Treasurer-Tax Collector,General Administration & Finance,27676421.00,25122161.41,-2554259.59,-0.09229,Under budget
+2019,ADM,ADM GSA - City Administrator,General Administration & Finance,72229035.00,74497697.79,2268662.79,0.031409,Within tolerance
+2019,REG,REG Elections,General Administration & Finance,18320746.00,16118099.98,-2202646.02,-0.120227,Under budget
+2019,REC,REC Recreation & Park Commsn,Culture & Recreation,80499903.00,82565134.97,2065231.97,0.025655,Within tolerance
+2019,CPC,CPC City Planning,General Administration & Finance,44416978.00,43135970.84,-1281007.16,-0.02884,Within tolerance
+2019,ADP,ADP Adult Probation,Public Protection,35928160.00,34690288.23,-1237871.77,-0.034454,Within tolerance
+2019,POL,POL Police,Public Protection,540025453.00,541093597.07,1068144.07,0.001978,Within tolerance
+2019,MYR,MYR Mayor,General Administration & Finance,8350618.00,7476770.12,-873847.88,-0.104645,Within tolerance
+2019,DAT,DAT District Attorney,Public Protection,53276780.00,54137960.03,861180.03,0.016164,Within tolerance
+2019,CON,CON Controller,General Administration & Finance,17475251.00,18323673.65,848422.65,0.04855,Within tolerance
+2019,DPA,DPA Police Accountabilty,Public Protection,8043576.00,7285828.87,-757747.13,-0.094205,Within tolerance
+2019,HSS,HSS Health Service System,General Administration & Finance,11632022.00,10888016.68,-744005.32,-0.063962,Within tolerance
+2019,ASR,ASR Assessor - Recorder,General Administration & Finance,23036808.00,22344393.63,-692414.37,-0.030057,Within tolerance
+2019,ETH,ETH Ethics Commission,General Administration & Finance,4169222.00,3651517.50,-517704.50,-0.124173,Within tolerance
+2019,BOS,BOS Board of Supervisors,General Administration & Finance,15690926.00,15203150.99,-487775.01,-0.031086,Within tolerance
+2019,TIS,DT  GSA - Technology,General Administration & Finance,3811518.00,3357042.04,-454475.96,-0.119238,Within tolerance
+2019,DPW,DPW Public Works,"Public Works, Transportation & Commerce",68865739.00,68456287.47,-409451.53,-0.005946,Within tolerance
+2019,LLB,LLB Law Library,Culture & Recreation,2160788.00,1796292.75,-364495.25,-0.168686,Within tolerance
+2019,DEM,DEM Emergency Management,Public Protection,55393203.00,55042711.34,-350491.66,-0.006327,Within tolerance
+2019,PDR,PDR Public Defender,Public Protection,38349140.00,38020741.78,-328398.22,-0.008563,Within tolerance
+2019,AAM,AAM Asian Art Museum,Culture & Recreation,9799977.00,10120748.15,320771.15,0.032732,Within tolerance
+2019,HRD,HRD Human Resources,General Administration & Finance,20384673.00,20076149.45,-308523.55,-0.015135,Within tolerance
+2019,FAM,FAM Fine Arts Museum,Culture & Recreation,15846317.00,16081991.73,235674.73,0.014873,Within tolerance
+2019,HRC,HRC Human Rights Commission,Human Welfare & Neighborhood Development,4741736.00,4971876.81,230140.81,0.048535,Within tolerance
+2019,HOM,HOM Homelessness Services,Human Welfare & Neighborhood Development,163556393.00,163761042.75,204649.75,0.001251,Within tolerance
+2019,ECN,ECN Economic & Wrkfrce Dvlpmnt,"Public Works, Transportation & Commerce",1071577.00,1243369.21,171792.21,0.160317,Within tolerance
+2019,ART,ART Arts Commission,Culture & Recreation,1918544.00,2083783.32,165239.32,0.086127,Within tolerance
+2019,USD,USD County Education Office,Human Welfare & Neighborhood Development,116000.00,0.00,-116000.00,-1.0,Within tolerance
+2019,CSC,CSC Civil Service Commission,General Administration & Finance,1262072.00,1175368.30,-86703.70,-0.068699,Within tolerance
+2019,BOA,BOA Board of Appeals,"Public Works, Transportation & Commerce",1072300.00,999047.91,-73252.09,-0.068313,Within tolerance
+2019,SCI,SCI Academy of Sciences,Culture & Recreation,5400855.00,5327886.95,-72968.05,-0.01351,Within tolerance
+2019,WOM,WOM Status of Women,Human Welfare & Neighborhood Development,9033994.00,9030869.40,-3124.60,-0.000346,Within tolerance
+2020,DPH,DPH Public Health,Community Health,775662590.00,905880532.02,130217942.02,0.16788,Over budget
+2020,HSA,HSA Human Services Agency,Human Welfare & Neighborhood Development,858450069.00,917914478.39,59464409.39,0.06927,Over budget
+2020,GEN,GEN General City - Unallocated,General City Responsibilities,156627496.00,130273210.99,-26354285.01,-0.168261,Under budget
+2020,CRT,CRT Superior Court,Public Protection,32759405.00,49895229.52,17135824.52,0.523081,Over budget
+2020,POL,POL Police,Public Protection,590477038.00,578391536.51,-12085501.49,-0.020467,Within tolerance
+2020,FIR,FIR Fire Department,Public Protection,376458907.00,387838834.93,11379927.93,0.030229,Within tolerance
+2020,WAR,WAR War Memorial,Culture & Recreation,9357476.00,0.00,-9357476.00,-1.0,Under budget
+2020,JUV,JUV Juvenile Probation,Public Protection,34356986.00,26613788.66,-7743197.34,-0.225375,Under budget
+2020,SHF,SHF Sheriff,Public Protection,224007812.00,220386595.81,-3621216.19,-0.016166,Within tolerance
+2020,CPC,CPC City Planning,General Administration & Finance,45759300.00,42213456.43,-3545843.57,-0.077489,Under budget
+2020,DEM,DEM Emergency Management,Public Protection,58638717.00,61875585.81,3236868.81,0.0552,Over budget
+2020,ADP,ADP Adult Probation,Public Protection,38040281.00,41139654.30,3099373.30,0.081476,Over budget
+2020,CAT,CAT City Attorney,General Administration & Finance,83725227.00,86486541.20,2761314.20,0.032981,Within tolerance
+2020,HOM,HOM Homelessness Services,Human Welfare & Neighborhood Development,176825149.00,174433925.69,-2391223.31,-0.013523,Within tolerance
+2020,TTX,TTX Treasurer-Tax Collector,General Administration & Finance,28601868.00,26684464.04,-1917403.96,-0.067038,Under budget
+2020,DPW,DPW Public Works,"Public Works, Transportation & Commerce",75491243.00,77253056.90,1761813.90,0.023338,Within tolerance
+2020,DAT,DAT District Attorney,Public Protection,57004448.00,58633787.46,1629339.46,0.028583,Within tolerance
+2020,BOS,BOS Board of Supervisors,General Administration & Finance,17919926.00,16543052.99,-1376873.01,-0.076835,Under budget
+2020,DPA,DPA Police Accountabilty,Public Protection,10620966.00,9550423.40,-1070542.60,-0.100795,Under budget
+2020,CON,CON Controller,General Administration & Finance,18844779.00,19688068.98,843289.98,0.044749,Within tolerance
+2020,ETH,ETH Ethics Commission,General Administration & Finance,4569866.00,3759489.15,-810376.85,-0.177331,Within tolerance
+2020,MYR,MYR Mayor,General Administration & Finance,8725090.00,8008421.81,-716668.19,-0.082139,Within tolerance
+2020,CHF,CHF Children;Youth & Families,Human Welfare & Neighborhood Development,6094461.00,6710742.20,616281.20,0.101122,Within tolerance
+2020,REG,REG Elections,General Administration & Finance,25969119.00,26567275.99,598156.99,0.023033,Within tolerance
+2020,AAM,AAM Asian Art Museum,Culture & Recreation,10129238.00,9689193.80,-440044.20,-0.043443,Within tolerance
+2020,SCI,SCI Academy of Sciences,Culture & Recreation,5512734.00,5082570.37,-430163.63,-0.078031,Within tolerance
+2020,HSS,HSS Health Service System,General Administration & Finance,12087904.00,11711086.51,-376817.49,-0.031173,Within tolerance
+2020,LLB,LLB Law Library,Culture & Recreation,2140990.00,1777366.23,-363623.77,-0.169839,Within tolerance
+2020,WOM,WOM Status of Women,Human Welfare & Neighborhood Development,9520496.00,9183204.76,-337291.24,-0.035428,Within tolerance
+2020,TIS,DT  GSA - Technology,General Administration & Finance,3461577.00,3741442.32,279865.32,0.080849,Within tolerance
+2020,ART,ART Arts Commission,Culture & Recreation,2637201.00,2397568.14,-239632.86,-0.090866,Within tolerance
+2020,HRD,HRD Human Resources,General Administration & Finance,21093275.00,20877388.61,-215886.39,-0.010235,Within tolerance
+2020,FAM,FAM Fine Arts Museum,Culture & Recreation,16979315.00,16773041.16,-206273.84,-0.012149,Within tolerance
+2020,ECN,ECN Economic & Wrkfrce Dvlpmnt,"Public Works, Transportation & Commerce",1167135.00,966093.90,-201041.10,-0.172252,Within tolerance
+2020,CSC,CSC Civil Service Commission,General Administration & Finance,1336124.00,1159090.77,-177033.23,-0.132498,Within tolerance
+2020,PDR,PDR Public Defender,Public Protection,41081295.00,40906996.92,-174298.08,-0.004243,Within tolerance
+2020,REC,REC Recreation & Park Commsn,Culture & Recreation,85252804.00,85376045.16,123241.16,0.001446,Within tolerance
+2020,BOA,BOA Board of Appeals,"Public Works, Transportation & Commerce",1163817.00,1090322.81,-73494.19,-0.063149,Within tolerance
+2020,ASR,ASR Assessor - Recorder,General Administration & Finance,24515831.00,24543916.46,28085.46,0.001146,Within tolerance
+2020,HRC,HRC Human Rights Commission,Human Welfare & Neighborhood Development,6031538.00,6011234.39,-20303.61,-0.003366,Within tolerance
+2020,ADM,ADM GSA - City Administrator,General Administration & Finance,77105272.00,77107491.53,2219.53,2.9e-05,Within tolerance
+2021,DPH,DPH Public Health,Community Health,805510408.00,852740259.21,47229851.21,0.058633,Over budget
+2021,FIR,FIR Fire Department,Public Protection,369992408.00,402907137.27,32914729.27,0.088961,Over budget
+2021,GEN,GEN General City - Unallocated,General City Responsibilities,146314616.00,113926265.82,-32388350.18,-0.221361,Under budget
+2021,HSA,HSA Human Services Agency,Human Welfare & Neighborhood Development,926988028.00,942750373.05,15762345.05,0.017004,Within tolerance
+2021,CRT,CRT Superior Court,Public Protection,33463253.00,48627721.75,15164468.75,0.453168,Over budget
+2021,POL,POL Police,Public Protection,561328977.00,575787918.37,14458941.37,0.025758,Within tolerance
+2021,HOM,HOM Homelessness Services,Human Welfare & Neighborhood Development,189584517.00,179375947.38,-10208569.62,-0.053847,Under budget
+2021,WAR,WAR War Memorial,Culture & Recreation,9253577.00,301712.29,-8951864.71,-0.967395,Under budget
+2021,SHF,SHF Sheriff,Public Protection,211743243.00,218463225.29,6719982.29,0.031736,Within tolerance
+2021,REG,REG Elections,General Administration & Finance,24388329.00,18395035.96,-5993293.04,-0.245744,Under budget
+2021,CAT,CAT City Attorney,General Administration & Finance,85967808.00,91155378.95,5187570.95,0.060343,Over budget
+2021,CPC,CPC City Planning,General Administration & Finance,47611430.00,42940086.75,-4671343.25,-0.098114,Under budget
+2021,ADP,ADP Adult Probation,Public Protection,37580970.00,40788217.99,3207247.99,0.085342,Over budget
+2021,JUV,JUV Juvenile Probation,Public Protection,31562108.00,28605080.87,-2957027.13,-0.093689,Under budget
+2021,DEM,DEM Emergency Management,Public Protection,55983280.00,58615688.59,2632408.59,0.047021,Within tolerance
+2021,HRD,HRD Human Resources,General Administration & Finance,21852595.00,20066156.43,-1786438.57,-0.081749,Under budget
+2021,DPW,DPW Public Works,"Public Works, Transportation & Commerce",73306196.00,74921559.19,1615363.19,0.022036,Within tolerance
+2021,ADM,ADM GSA - City Administrator,General Administration & Finance,76739210.00,78017722.95,1278512.95,0.01666,Within tolerance
+2021,MYR,MYR Mayor,General Administration & Finance,8600137.00,7555584.96,-1044552.04,-0.121458,Under budget
+2021,DAT,DAT District Attorney,Public Protection,56694156.00,57669072.50,974916.50,0.017196,Within tolerance
+2021,REC,REC Recreation & Park Commsn,Culture & Recreation,80505465.00,81356910.96,851445.96,0.010576,Within tolerance
+2021,ETH,ETH Ethics Commission,General Administration & Finance,4724515.00,4117561.42,-606953.58,-0.128469,Within tolerance
+2021,BOS,BOS Board of Supervisors,General Administration & Finance,18247078.00,17686637.25,-560440.75,-0.030714,Within tolerance
+2021,CHF,CHF Children;Youth & Families,Human Welfare & Neighborhood Development,1777823.00,1230944.80,-546878.20,-0.307611,Within tolerance
+2021,TTX,TTX Treasurer-Tax Collector,General Administration & Finance,27179414.00,26640994.73,-538419.27,-0.01981,Within tolerance
+2021,TIS,DT  GSA - Technology,General Administration & Finance,4188407.00,3752083.80,-436323.20,-0.104174,Within tolerance
+2021,FAM,FAM Fine Arts Museum,Culture & Recreation,16924033.00,17322397.95,398364.95,0.023538,Within tolerance
+2021,PDR,PDR Public Defender,Public Protection,42015913.00,41651802.26,-364110.74,-0.008666,Within tolerance
+2021,HSS,HSS Health Service System,General Administration & Finance,12102328.00,11756675.45,-345652.55,-0.028561,Within tolerance
+2021,CSC,CSC Civil Service Commission,General Administration & Finance,1286033.00,1044046.40,-241986.60,-0.188165,Within tolerance
+2021,WOM,WOM Status of Women,Human Welfare & Neighborhood Development,9870300.00,9665383.60,-204916.40,-0.020761,Within tolerance
+2021,SCI,SCI Academy of Sciences,Culture & Recreation,5284325.00,5104270.70,-180054.30,-0.034073,Within tolerance
+2021,DPA,DPA Police Accountabilty,Public Protection,10035143.00,9856168.25,-178974.75,-0.017835,Within tolerance
+2021,BOA,BOA Board of Appeals,"Public Works, Transportation & Commerce",1177452.00,1004893.86,-172558.14,-0.146552,Within tolerance
+2021,LLB,LLB Law Library,Culture & Recreation,1937106.00,1816627.28,-120478.72,-0.062195,Within tolerance
+2021,AAM,AAM Asian Art Museum,Culture & Recreation,9399998.00,9284965.17,-115032.83,-0.012238,Within tolerance
+2021,ART,ART Arts Commission,Culture & Recreation,2939022.00,3009511.35,70489.35,0.023984,Within tolerance
+2021,HRC,HRC Human Rights Commission,Human Welfare & Neighborhood Development,5930068.00,5976223.43,46155.43,0.007783,Within tolerance
+2021,ECN,ECN Economic & Wrkfrce Dvlpmnt,"Public Works, Transportation & Commerce",951587.00,981480.08,29893.08,0.031414,Within tolerance
+2021,CON,CON Controller,General Administration & Finance,18978511.00,18971902.16,-6608.84,-0.000348,Within tolerance
+2021,ASR,ASR Assessor - Recorder,General Administration & Finance,23072559.00,23066530.06,-6028.94,-0.000261,Within tolerance
+2022,FIR,FIR Fire Department,Public Protection,385780066.00,442194316.73,56414250.73,0.146234,Over budget
+2022,HSA,HSA Human Services Agency,Human Welfare & Neighborhood Development,950355814.00,978999316.42,28643502.42,0.03014,Within tolerance
+2022,POL,POL Police,Public Protection,562461172.00,589647700.60,27186528.60,0.048335,Within tolerance
+2022,DPH,DPH Public Health,Community Health,858628188.00,880120586.37,21492398.37,0.025031,Within tolerance
+2022,CRT,CRT Superior Court,Public Protection,33463253.00,48114472.95,14651219.95,0.43783,Over budget
+2022,SHF,SHF Sheriff,Public Protection,223451260.00,236239425.04,12788165.04,0.05723,Over budget
+2022,GEN,GEN General City - Unallocated,General City Responsibilities,161926810.00,150694029.61,-11232780.39,-0.069369,Under budget
+2022,WAR,WAR War Memorial,Culture & Recreation,9502809.00,357541.75,-9145267.25,-0.962375,Under budget
+2022,CAT,CAT City Attorney,General Administration & Finance,90685515.00,96797260.07,6111745.07,0.067395,Over budget
+2022,CPC,CPC City Planning,General Administration & Finance,48756488.00,43960612.29,-4795875.71,-0.098364,Under budget
+2022,HOM,HOM Homelessness Services,Human Welfare & Neighborhood Development,204264818.00,199966399.48,-4298418.52,-0.021043,Within tolerance
+2022,JUV,JUV Juvenile Probation,Public Protection,31415723.00,28319470.65,-3096252.35,-0.098557,Under budget
+2022,REG,REG Elections,General Administration & Finance,30671997.00,33683412.49,3011415.49,0.098181,Over budget
+2022,TTX,TTX Treasurer-Tax Collector,General Administration & Finance,29414848.00,26757776.33,-2657071.67,-0.090331,Under budget
+2022,ADM,ADM GSA - City Administrator,General Administration & Finance,85932229.00,83465908.11,-2466320.89,-0.028701,Within tolerance
+2022,DEM,DEM Emergency Management,Public Protection,61898658.00,59487460.79,-2411197.21,-0.038954,Within tolerance
+2022,HRD,HRD Human Resources,General Administration & Finance,26045133.00,24386508.04,-1658624.96,-0.063683,Under budget
+2022,ETH,ETH Ethics Commission,General Administration & Finance,6551078.00,4954727.51,-1596350.49,-0.243678,Under budget
+2022,REC,REC Recreation & Park Commsn,Culture & Recreation,93588344.00,94664306.41,1075962.41,0.011497,Within tolerance
+2022,DPW,DPW Public Works,"Public Works, Transportation & Commerce",78492372.00,79524842.74,1032470.74,0.013154,Within tolerance
+2022,CON,CON Controller,General Administration & Finance,20749005.00,21776075.83,1027070.83,0.0495,Within tolerance
+2022,PDR,PDR Public Defender,Public Protection,45249429.00,44251329.47,-998099.53,-0.022058,Within tolerance
+2022,ADP,ADP Adult Probation,Public Protection,41329685.00,42167872.02,838187.02,0.020281,Within tolerance
+2022,MYR,MYR Mayor,General Administration & Finance,9056388.00,8415959.92,-640428.08,-0.070716,Within tolerance
+2022,FAM,FAM Fine Arts Museum,Culture & Recreation,18547407.00,17938562.39,-608844.61,-0.032826,Within tolerance
+2022,HSS,HSS Health Service System,General Administration & Finance,12570769.00,11984018.33,-586750.67,-0.046676,Within tolerance
+2022,AAM,AAM Asian Art Museum,Culture & Recreation,9513584.00,10097876.38,584292.38,0.061417,Within tolerance
+2022,ASR,ASR Assessor - Recorder,General Administration & Finance,24614247.00,24057329.30,-556917.70,-0.022626,Within tolerance
+2022,ECN,ECN Economic & Wrkfrce Dvlpmnt,"Public Works, Transportation & Commerce",1386425.00,1935091.42,548666.42,0.395742,Within tolerance
+2022,DAT,DAT District Attorney,Public Protection,63273421.00,62803401.73,-470019.27,-0.007428,Within tolerance
+2022,BOS,BOS Board of Supervisors,General Administration & Finance,19826601.00,19468256.72,-358344.28,-0.018074,Within tolerance
+2022,DPA,DPA Police Accountabilty,Public Protection,9153996.00,9437724.23,283728.23,0.030995,Within tolerance
+2022,CSC,CSC Civil Service Commission,General Administration & Finance,1388312.00,1115810.61,-272501.39,-0.196283,Within tolerance
+2022,WOM,WOM Status of Women,Human Welfare & Neighborhood Development,10748322.00,10969693.87,221371.87,0.020596,Within tolerance
+2022,CHF,CHF Children;Youth & Families,Human Welfare & Neighborhood Development,2578598.00,2793075.29,214477.29,0.083176,Within tolerance
+2022,LLB,LLB Law Library,Culture & Recreation,2033206.00,1875511.82,-157694.18,-0.077559,Within tolerance
+2022,HRC,HRC Human Rights Commission,Human Welfare & Neighborhood Development,6318732.00,6179972.91,-138759.09,-0.02196,Within tolerance
+2022,TIS,DT  GSA - Technology,General Administration & Finance,4005380.00,3936737.78,-68642.22,-0.017138,Within tolerance
+2022,SCI,SCI Academy of Sciences,Culture & Recreation,5154171.00,5100860.33,-53310.67,-0.010343,Within tolerance
+2022,ART,ART Arts Commission,Culture & Recreation,2912263.00,2943678.96,31415.96,0.010787,Within tolerance
+2022,BOA,BOA Board of Appeals,"Public Works, Transportation & Commerce",1095914.00,1096511.06,597.06,0.000545,Within tolerance
+2023,SAS,SAS Dept of Sanitation & Sts,"Public Works, Transportation & Commerce",65863293.00,0.00,-65863293.00,-1.0,Under budget
+2023,DPW,DPW Public Works,"Public Works, Transportation & Commerce",27138673.00,90438245.56,63299572.56,2.332449,Over budget
+2023,DPH,DPH Public Health,Community Health,957376192.00,895575769.69,-61800422.31,-0.064552,Under budget
+2023,POL,POL Police,Public Protection,606772711.00,641713990.42,34941279.42,0.057585,Over budget
+2023,HSA,HSA Human Services Agency,Human Welfare & Neighborhood Development,975072515.00,999502794.10,24430279.10,0.025055,Within tolerance
+2023,CRT,CRT Superior Court,Public Protection,33363253.00,50243068.29,16879815.29,0.50594,Over budget
+2023,WAR,WAR War Memorial,Culture & Recreation,9520809.00,398216.75,-9122592.25,-0.958174,Under budget
+2023,SHF,SHF Sheriff,Public Protection,253966296.00,245324978.77,-8641317.23,-0.034025,Within tolerance
+2023,DEM,DEM Emergency Management,Public Protection,72410192.00,65185169.59,-7225022.41,-0.099779,Under budget
+2023,FIR,FIR Fire Department,Public Protection,446284253.00,452866325.78,6582072.78,0.014749,Within tolerance
+2023,GEN,GEN General City - Unallocated,General City Responsibilities,184785044.00,191272346.22,6487302.22,0.035107,Within tolerance
+2023,ADP,ADP Adult Probation,Public Protection,50364855.00,44720807.54,-5644047.46,-0.112063,Under budget
+2023,CAT,CAT City Attorney,General Administration & Finance,96029888.00,101496786.76,5466898.76,0.056929,Over budget
+2023,CPC,CPC City Planning,General Administration & Finance,47973887.00,43257921.93,-4715965.07,-0.098303,Under budget
+2023,JUV,JUV Juvenile Probation,Public Protection,32004925.00,28485499.25,-3519425.75,-0.109965,Under budget
+2023,HOM,HOM Homelessness Services,Human Welfare & Neighborhood Development,254418181.00,257301853.52,2883672.52,0.011334,Within tolerance
+2023,ADM,ADM GSA - City Administrator,General Administration & Finance,90992400.00,88215345.88,-2777054.12,-0.03052,Within tolerance
+2023,TTX,TTX Treasurer-Tax Collector,General Administration & Finance,28344815.00,25760687.78,-2584127.22,-0.091168,Under budget
+2023,REC,REC Recreation & Park Commsn,Culture & Recreation,101298139.00,98808145.04,-2489993.96,-0.024581,Within tolerance
+2023,ETH,ETH Ethics Commission,General Administration & Finance,7139993.00,5688211.27,-1451781.73,-0.203331,Under budget
+2023,CON,CON Controller,General Administration & Finance,20092681.00,18772996.61,-1319684.39,-0.06568,Under budget
+2023,HSS,HSS Health Service System,General Administration & Finance,13550734.00,12328053.97,-1222680.03,-0.09023,Under budget
+2023,DEC,DEC Dept of Early Childhood,Human Welfare & Neighborhood Development,65716525.00,64755209.19,-961315.81,-0.014628,Within tolerance
+2023,HRC,HRC Human Rights Commission,Human Welfare & Neighborhood Development,7178013.00,6304527.33,-873485.67,-0.121689,Within tolerance
+2023,ASR,ASR Assessor - Recorder,General Administration & Finance,27637025.00,26777096.19,-859928.81,-0.031115,Within tolerance
+2023,DPA,DPA Police Accountabilty,Public Protection,9576177.00,10383960.73,807783.73,0.084353,Within tolerance
+2023,FAM,FAM Fine Arts Museum,Culture & Recreation,19046444.00,19753490.95,707046.95,0.037122,Within tolerance
+2023,MYR,MYR Mayor,General Administration & Finance,8933770.00,8258627.18,-675142.82,-0.075572,Within tolerance
+2023,SCI,SCI Academy of Sciences,Culture & Recreation,6440747.00,5773436.83,-667310.17,-0.103608,Within tolerance
+2023,CHF,CHF Children;Youth & Families,Human Welfare & Neighborhood Development,2579638.00,1953153.10,-626484.90,-0.242858,Within tolerance
+2023,HRD,HRD Human Resources,General Administration & Finance,28851584.00,28356017.51,-495566.49,-0.017176,Within tolerance
+2023,AAM,AAM Asian Art Museum,Culture & Recreation,10006455.00,10496057.46,489602.46,0.048929,Within tolerance
+2023,WOM,WOM Status of Women,Human Welfare & Neighborhood Development,14534165.00,14837047.34,302882.34,0.020839,Within tolerance
+2023,REG,REG Elections,General Administration & Finance,23306278.00,23580276.35,273998.35,0.011756,Within tolerance
+2023,DAT,DAT District Attorney,Public Protection,65938331.00,66198981.25,260650.25,0.003953,Within tolerance
+2023,LLB,LLB Law Library,Culture & Recreation,2131664.00,1882961.10,-248702.90,-0.116671,Within tolerance
+2023,ECN,ECN Economic & Wrkfrce Dvlpmnt,"Public Works, Transportation & Commerce",1463756.00,1664267.70,200511.70,0.136984,Within tolerance
+2023,BOS,BOS Board of Supervisors,General Administration & Finance,21300399.00,21484104.81,183705.81,0.008625,Within tolerance
+2023,CSC,CSC Civil Service Commission,General Administration & Finance,1447365.00,1284550.47,-162814.53,-0.11249,Within tolerance
+2023,TIS,DT  GSA - Technology,General Administration & Finance,4220737.00,4091458.87,-129278.13,-0.030629,Within tolerance
+2023,PDR,PDR Public Defender,Public Protection,48033961.00,47918631.11,-115329.89,-0.002401,Within tolerance
+2023,BOA,BOA Board of Appeals,"Public Works, Transportation & Commerce",1195116.00,1211358.77,16242.77,0.013591,Within tolerance
+2023,ART,ART Arts Commission,Culture & Recreation,3069549.00,3057899.49,-11649.51,-0.003795,Within tolerance
+2024,HSA,HSA Human Services Agency,Human Welfare & Neighborhood Development,1018935720.00,1046727211.09,27791491.09,0.027275,Within tolerance
+2024,GEN,GEN General City - Unallocated,General City Responsibilities,152289489.00,171267012.37,18977523.37,0.124615,Over budget
+2024,CRT,CRT Superior Court,Public Protection,32781944.00,49563775.46,16781831.46,0.511923,Over budget
+2024,DPH,DPH Public Health,Community Health,950109244.00,933348168.65,-16761075.35,-0.017641,Within tolerance
+2024,POL,POL Police,Public Protection,659594465.00,674618370.42,15023905.42,0.022777,Within tolerance
+2024,WAR,WAR War Memorial,Culture & Recreation,9570578.00,505306.00,-9065272.00,-0.947202,Under budget
+2024,FIR,FIR Fire Department,Public Protection,456822879.00,465576165.53,8753286.53,0.019161,Within tolerance
+2024,CAT,CAT City Attorney,General Administration & Finance,101235530.00,107770542.39,6535012.39,0.064553,Over budget
+2024,REC,REC Recreation & Park Commsn,Culture & Recreation,105974999.00,99917067.72,-6057931.28,-0.057164,Under budget
+2024,DPW,DPW Public Works,"Public Works, Transportation & Commerce",99658379.00,95113487.97,-4544891.03,-0.045605,Within tolerance
+2024,SHF,SHF Sheriff,Public Protection,250458207.00,254382304.59,3924097.59,0.015668,Within tolerance
+2024,JUV,JUV Juvenile Probation,Public Protection,30390182.00,26854625.58,-3535556.42,-0.116339,Under budget
+2024,MYR,MYR Mayor,General Administration & Finance,12242977.00,8839959.32,-3403017.68,-0.277957,Under budget
+2024,CPC,CPC City Planning,General Administration & Finance,46186578.00,42799334.68,-3387243.32,-0.073338,Under budget
+2024,DEC,DEC Dept of Early Childhood,Human Welfare & Neighborhood Development,49558814.00,46971347.20,-2587466.80,-0.05221,Under budget
+2024,DEM,DEM Emergency Management,Public Protection,74944633.00,72507582.70,-2437050.30,-0.032518,Within tolerance
+2024,ADP,ADP Adult Probation,Public Protection,50781995.00,48948695.99,-1833299.01,-0.036101,Within tolerance
+2024,DAT,DAT District Attorney,Public Protection,71216585.00,69601501.46,-1615083.54,-0.022678,Within tolerance
+2024,HOM,HOM Homelessness Services,Human Welfare & Neighborhood Development,266637118.00,265148698.85,-1488419.15,-0.005582,Within tolerance
+2024,ASR,ASR Assessor - Recorder,General Administration & Finance,31470414.00,30013311.21,-1457102.79,-0.046301,Within tolerance
+2024,ETH,ETH Ethics Commission,General Administration & Finance,7091012.00,5748160.73,-1342851.27,-0.189374,Under budget
+2024,TTX,TTX Treasurer-Tax Collector,General Administration & Finance,27671717.00,26613208.78,-1058508.22,-0.038252,Within tolerance
+2024,ADM,ADM GSA - City Administrator,General Administration & Finance,82184938.00,81327716.02,-857221.98,-0.01043,Within tolerance
+2024,SCI,SCI Academy of Sciences,Culture & Recreation,6820964.00,6058094.29,-762869.71,-0.111842,Within tolerance
+2024,REG,REG Elections,General Administration & Finance,22942949.00,22353562.09,-589386.91,-0.025689,Within tolerance
+2024,HRD,HRD Human Resources,General Administration & Finance,29238064.00,28681363.06,-556700.94,-0.01904,Within tolerance
+2024,BOS,BOS Board of Supervisors,General Administration & Finance,22202492.00,22681849.11,479357.11,0.02159,Within tolerance
+2024,TIS,DT  GSA - Technology,General Administration & Finance,4472912.00,4147319.90,-325592.10,-0.072792,Within tolerance
+2024,WOM,WOM Status of Women,Human Welfare & Neighborhood Development,13766542.00,13447297.93,-319244.07,-0.02319,Within tolerance
+2024,ECN,ECN Economic & Wrkfrce Dvlpmnt,"Public Works, Transportation & Commerce",1897327.00,2127156.56,229829.56,0.121133,Within tolerance
+2024,HSS,HSS Health Service System,General Administration & Finance,13862082.00,13636627.41,-225454.59,-0.016264,Within tolerance
+2024,AAM,AAM Asian Art Museum,Culture & Recreation,10297225.00,10516586.53,219361.53,0.021303,Within tolerance
+2024,ART,ART Arts Commission,Culture & Recreation,2257662.00,2073686.62,-183975.38,-0.081489,Within tolerance
+2024,PDR,PDR Public Defender,Public Protection,50432703.00,50270711.76,-161991.24,-0.003212,Within tolerance
+2024,CSC,CSC Civil Service Commission,General Administration & Finance,1511609.00,1392759.20,-118849.80,-0.078625,Within tolerance
+2024,DPA,DPA Police Accountabilty,Public Protection,9360353.00,9474174.72,113821.72,0.01216,Within tolerance
+2024,LLB,LLB Law Library,Culture & Recreation,1794860.00,1702492.29,-92367.71,-0.051462,Within tolerance
+2024,CHF,CHF Children;Youth & Families,Human Welfare & Neighborhood Development,2133920.00,2054912.77,-79007.23,-0.037024,Within tolerance
+2024,BOA,BOA Board of Appeals,"Public Works, Transportation & Commerce",1143037.00,1087087.37,-55949.63,-0.048948,Within tolerance
+2024,FAM,FAM Fine Arts Museum,Culture & Recreation,20290217.00,20341688.21,51471.21,0.002537,Within tolerance
+2024,CON,CON Controller,General Administration & Finance,20750373.00,20740573.69,-9799.31,-0.000472,Within tolerance
+2024,HRC,HRC Human Rights Commission,Human Welfare & Neighborhood Development,8116406.00,8116041.82,-364.18,-4.5e-05,Within tolerance
+2025,DPH,DPH Public Health,Community Health,992304832.00,1074809415.06,82504583.06,0.083144,Over budget
+2025,HSA,HSA Human Services Agency,Human Welfare & Neighborhood Development,1071820437.00,1092163528.21,20343091.21,0.01898,Within tolerance
+2025,CRT,CRT Superior Court,Public Protection,32956944.00,49739285.05,16782341.05,0.50922,Over budget
+2025,POL,POL Police,Public Protection,703360090.00,714075128.27,10715038.27,0.015234,Within tolerance
+2025,WAR,WAR War Memorial,Culture & Recreation,9088284.00,510269.31,-8578014.69,-0.943854,Under budget
+2025,FIR,FIR Fire Department,Public Protection,471291625.00,479699203.67,8407578.67,0.017839,Within tolerance
+2025,MYR,MYR Mayor,General Administration & Finance,17466418.00,9375694.26,-8090723.74,-0.463216,Under budget
+2025,DEC,DEC Dept of Early Childhood,Human Welfare & Neighborhood Development,53898709.00,46817969.68,-7080739.32,-0.131371,Under budget
+2025,CAT,CAT City Attorney,General Administration & Finance,109785085.00,116516882.74,6731797.74,0.061318,Over budget
+2025,GEN,GEN General City - Unallocated,General City Responsibilities,154500515.00,148139325.55,-6361189.45,-0.041173,Within tolerance
+2025,SHF,SHF Sheriff,Public Protection,273668504.00,278672424.07,5003920.07,0.018285,Within tolerance
+2025,REG,REG Elections,General Administration & Finance,25672135.00,21647036.23,-4025098.77,-0.156789,Under budget
+2025,HOM,HOM Homelessness Services,Human Welfare & Neighborhood Development,270851336.00,268140900.78,-2710435.22,-0.010007,Within tolerance
+2025,ADM,ADM GSA - City Administrator,General Administration & Finance,79090883.00,81351795.79,2260912.79,0.028586,Within tolerance
+2025,JUV,JUV Juvenile Probation,Public Protection,29877213.00,27664625.66,-2212587.34,-0.074056,Under budget
+2025,ADP,ADP Adult Probation,Public Protection,54622566.00,56680157.46,2057591.46,0.037669,Within tolerance
+2025,HRD,HRD Human Resources,General Administration & Finance,30067802.00,28200066.02,-1867735.98,-0.062117,Under budget
+2025,CON,CON Controller,General Administration & Finance,21079177.00,22661514.36,1582337.36,0.075066,Over budget
+2025,DAT,DAT District Attorney,Public Protection,75325321.00,73876447.27,-1448873.73,-0.019235,Within tolerance
+2025,ASR,ASR Assessor - Recorder,General Administration & Finance,34571082.00,33144423.04,-1426658.96,-0.041267,Within tolerance
+2025,CPC,CPC City Planning,General Administration & Finance,41544826.00,40167893.09,-1376932.91,-0.033143,Within tolerance
+2025,DPW,DPW Public Works,"Public Works, Transportation & Commerce",96836754.00,97945515.44,1108761.44,0.01145,Within tolerance
+2025,ETH,ETH Ethics Commission,General Administration & Finance,6759432.00,5940508.34,-818923.66,-0.121153,Within tolerance
+2025,FAM,FAM Fine Arts Museum,Culture & Recreation,20681204.00,21453548.86,772344.86,0.037345,Within tolerance
+2025,HSS,HSS Health Service System,General Administration & Finance,12682101.00,12087480.33,-594620.67,-0.046887,Within tolerance
+2025,TTX,TTX Treasurer-Tax Collector,General Administration & Finance,24987593.00,24431797.38,-555795.62,-0.022243,Within tolerance
+2025,DEM,DEM Emergency Management,Public Protection,76794285.00,77290341.34,496056.34,0.00646,Within tolerance
+2025,AAM,AAM Asian Art Museum,Culture & Recreation,10561063.00,11042367.94,481304.94,0.045574,Within tolerance
+2025,WOM,WOM Status of Women,Human Welfare & Neighborhood Development,11709801.00,11232888.87,-476912.13,-0.040728,Within tolerance
+2025,SCI,SCI Academy of Sciences,Culture & Recreation,6730020.00,6283556.25,-446463.75,-0.066339,Within tolerance
+2025,ECN,ECN Economic & Wrkfrce Dvlpmnt,"Public Works, Transportation & Commerce",1909910.00,2346798.43,436888.43,0.228748,Within tolerance
+2025,TIS,DT  GSA - Technology,General Administration & Finance,4532603.00,4124599.07,-408003.93,-0.090015,Within tolerance
+2025,BOS,BOS Board of Supervisors,General Administration & Finance,23027515.00,22737751.99,-289763.01,-0.012583,Within tolerance
+2025,BOA,BOA Board of Appeals,"Public Works, Transportation & Commerce",1198622.00,986421.32,-212200.68,-0.177037,Within tolerance
+2025,CHF,CHF Children;Youth & Families,Human Welfare & Neighborhood Development,1516895.00,1364083.03,-152811.97,-0.10074,Within tolerance
+2025,PDR,PDR Public Defender,Public Protection,55149148.00,55010491.06,-138656.94,-0.002514,Within tolerance
+2025,DPA,DPA Police Accountabilty,Public Protection,9280092.00,9199068.12,-81023.88,-0.008731,Within tolerance
+2025,HRC,HRC Human Rights Commission,Human Welfare & Neighborhood Development,9238295.00,9307311.06,69016.06,0.007471,Within tolerance
+2025,CSC,CSC Civil Service Commission,General Administration & Finance,1524657.00,1456209.14,-68447.86,-0.044894,Within tolerance
+2025,LLB,LLB Law Library,Culture & Recreation,1286319.00,1232497.24,-53821.76,-0.041842,Within tolerance
+2025,REC,REC Recreation & Park Commsn,Culture & Recreation,98245632.00,98214415.93,-31216.07,-0.000318,Within tolerance
+2025,ART,ART Arts Commission,Culture & Recreation,2164665.00,2179025.42,14360.42,0.006634,Within tolerance
+2026,DPH,DPH Public Health,Community Health,1074796771.00,1138882149.85,64085378.85,0.059626,Over budget
+2026,HSA,HSA Human Services Agency,Human Welfare & Neighborhood Development,1149613444.00,1115573478.09,-34039965.91,-0.02961,Within tolerance
+2026,CRT,CRT Superior Court,Public Protection,33200508.00,49994442.62,16793934.62,0.505834,Over budget
+2026,POL,POL Police,Public Protection,725795180.00,741751363.21,15956183.21,0.021984,Within tolerance
+2026,FIR,FIR Fire Department,Public Protection,489957789.00,500788636.40,10830847.40,0.022106,Within tolerance
+2026,GEN,GEN General City - Unallocated,General City Responsibilities,163657762.00,172742620.78,9084858.78,0.055511,Over budget
+2026,CAT,CAT City Attorney,General Administration & Finance,116049123.00,124966022.92,8916899.92,0.076837,Over budget
+2026,WAR,WAR War Memorial,Culture & Recreation,9072505.00,460779.76,-8611725.24,-0.949211,Under budget
+2026,MYR,MYR Mayor,General Administration & Finance,68833664.00,60711116.56,-8122547.44,-0.118003,Under budget
+2026,DEC,DEC Dept of Early Childhood,Human Welfare & Neighborhood Development,40227232.00,34718578.11,-5508653.89,-0.136938,Under budget
+2026,HOM,HOM Homelessness Services,Human Welfare & Neighborhood Development,234557056.00,238661489.82,4104433.82,0.017499,Within tolerance
+2026,REC,REC Recreation & Park Commsn,Culture & Recreation,109984218.00,113812376.93,3828158.93,0.034806,Within tolerance
+2026,CPC,CPC City Planning,General Administration & Finance,40714674.00,44484097.49,3769423.49,0.092581,Over budget
+2026,DAT,DAT District Attorney,Public Protection,78465744.00,75434752.70,-3030991.30,-0.038628,Within tolerance
+2026,ADP,ADP Adult Probation,Public Protection,54584762.00,56944438.81,2359676.81,0.04323,Within tolerance
+2026,SHF,SHF Sheriff,Public Protection,302074014.00,304401669.10,2327655.10,0.007706,Within tolerance
+2026,DPW,DPW Public Works,"Public Works, Transportation & Commerce",87172722.00,89404591.48,2231869.48,0.025603,Within tolerance
+2026,JUV,JUV Juvenile Probation,Public Protection,30390889.00,28188385.07,-2202503.93,-0.072473,Under budget
+2026,ADM,ADM GSA - City Administrator,General Administration & Finance,66593538.00,64741085.00,-1852453.00,-0.027817,Within tolerance
+2026,PDR,PDR Public Defender,Public Protection,57214607.00,59006753.08,1792146.08,0.031323,Within tolerance
+2026,HSS,HSS Health Service System,General Administration & Finance,12262123.00,11266657.17,-995465.83,-0.081182,Within tolerance
+2026,TTX,TTX Treasurer-Tax Collector,General Administration & Finance,25087962.00,24151547.76,-936414.24,-0.037325,Within tolerance
+2026,HRD,HRD Human Resources,General Administration & Finance,31016468.00,30108846.79,-907621.21,-0.029263,Within tolerance
+2026,DEM,DEM Emergency Management,Public Protection,80691079.00,79952760.04,-738318.96,-0.00915,Within tolerance
+2026,ETH,ETH Ethics Commission,General Administration & Finance,6555968.00,5859167.44,-696800.56,-0.106285,Within tolerance
+2026,BOS,BOS Board of Supervisors,General Administration & Finance,23905902.00,23358515.24,-547386.76,-0.022898,Within tolerance
+2026,ECN,ECN Economic & Wrkfrce Dvlpmnt,"Public Works, Transportation & Commerce",2066494.00,2531765.54,465271.54,0.22515,Within tolerance
+2026,TIS,DT  GSA - Technology,General Administration & Finance,5360314.00,4911789.28,-448524.72,-0.083675,Within tolerance
+2026,ASR,ASR Assessor - Recorder,General Administration & Finance,37446569.00,37883242.52,436673.52,0.011661,Within tolerance
+2026,REG,REG Elections,General Administration & Finance,22673794.00,23052409.90,378615.90,0.016698,Within tolerance
+2026,DPA,DPA Police Accountabilty,Public Protection,8889261.00,9212080.49,322819.49,0.036316,Within tolerance
+2026,HRC,HRC Human Rights Commission,Human Welfare & Neighborhood Development,9462061.00,9141305.93,-320755.07,-0.033899,Within tolerance
+2026,FAM,FAM Fine Arts Museum,Culture & Recreation,21233614.00,21534809.40,301195.40,0.014185,Within tolerance
+2026,AAM,AAM Asian Art Museum,Culture & Recreation,11293081.00,11463935.34,170854.34,0.015129,Within tolerance
+2026,BOA,BOA Board of Appeals,"Public Works, Transportation & Commerce",1254289.00,1103019.96,-151269.04,-0.120601,Within tolerance
+2026,CSC,CSC Civil Service Commission,General Administration & Finance,1612202.00,1509180.93,-103021.07,-0.063901,Within tolerance
+2026,SCI,SCI Academy of Sciences,Culture & Recreation,6785719.00,6684379.49,-101339.51,-0.014934,Within tolerance
+2026,LLB,LLB Law Library,Culture & Recreation,1240588.00,1153867.29,-86720.71,-0.069903,Within tolerance
+2026,CON,CON Controller,General Administration & Finance,22160950.00,22105490.80,-55459.20,-0.002503,Within tolerance
+2026,ART,ART Arts Commission,Culture & Recreation,1837458.00,1785027.55,-52430.45,-0.028534,Within tolerance
+2026,CHF,CHF Children;Youth & Families,Human Welfare & Neighborhood Development,50000.00,26635.72,-23364.28,-0.467286,Within tolerance
+2026,WOM,WOM Status of Women,Human Welfare & Neighborhood Development,0.00,206.14,206.14,,Within tolerance

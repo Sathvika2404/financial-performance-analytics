@@ -1,0 +1,28 @@
+check_name,severity,failures
+staged budget rows = raw rows,error,0
+staged actual rows = raw rows,error,0
+no NULL keys in staged budget,error,0
+no NULL keys in staged actuals,error,0
+only complete fiscal years FY2019-FY2026 loaded,error,0
+side is Revenue or Spending,error,0
+"adopted budget balanced each year within $10 (revenue = spending, all funds)",error,0
+DQ fiscal years where the adopted budget is off balance by $1-$10 (source rounding),warn,1
+fact grain unique,error,0
+fact budget total = staged budget total (to the cent),error,0
+fact actual total = staged actuals excl. related govt units (to the cent),error,0
+fact.department_code in dim_department,error,0
+fact account in dim_account,error,0
+fact.fiscal_year in dim_fiscal_year,error,0
+dimension keys unique,error,0
+variance = actual - budget on every line,error,0
+a01 spending actual = core-scope fact total,error,0
+a02 department variances sum to a01 spending variance (each year),error,0
+a09 bridge steps sum to FY2026 spending variance,error,0
+a03 cost categories sum to FY2026 core spending,error,0
+a06 overtime overrun by department sums to a05 total,error,0
+no core-scope department budget is more than 50% above its actual (allocation leak guard),error,0
+internal allocations (GFSUP) net to zero per fiscal year,error,0
+DQ actual rows flagged related government unit (excluded),warn,6300
+"DQ negative actual lines (refunds, reversals; kept)",warn,13365
+DQ core spending lines with actuals but no budget,warn,2702
+DQ department codes whose name changed in the period,warn,0

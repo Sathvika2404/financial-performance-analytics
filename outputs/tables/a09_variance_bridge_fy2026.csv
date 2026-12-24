@@ -1,0 +1,10 @@
+bridge_step,step_order,variance
+DPH Public Health,1,64085378.85
+HSA Human Services Agency,2,-34039965.91
+CRT Superior Court,3,16793934.62
+POL Police,4,15956183.21
+FIR Fire Department,5,10830847.40
+GEN General City - Unallocated,6,9084858.78
+CAT City Attorney,7,8916899.92
+WAR War Memorial,8,-8611725.24
+All other departments,9,-4393041.13

@@ -1,0 +1,1490 @@
+{
+  "generated_by": "python/run_pipeline.py",
+  "source": "City and County of San Francisco, DataSF: Budget (xdgd-c79v) and Spending and Revenue (bpnb-jwfb), ODC-PDDL",
+  "snapshot_downloaded_at": "2026-12-24T00:01:43+00:00",
+  "data_profile": {
+    "budget_rows": 229961,
+    "actual_rows": 215127,
+    "fact_lines": 71620,
+    "core_scope_lines": 15400,
+    "departments": 61,
+    "fiscal_years": [
+      2019,
+      2026
+    ]
+  },
+  "core_by_year": [
+    {
+      "fiscal_year": 2019,
+      "revenue_budget": 5009198003.0,
+      "revenue_actual": 5822618748.49,
+      "spending_budget": 3764927321.0,
+      "spending_actual": 3851556635.88,
+      "revenue_variance": 813420745.49,
+      "revenue_variance_pct": 0.162385,
+      "spending_variance": 86629314.88,
+      "spending_variance_pct": 0.02301,
+      "operating_result_budget": 1244270682.0,
+      "operating_result_actual": 1971062112.61,
+      "spending_actual_yoy": null,
+      "revenue_actual_yoy": null
+    },
+    {
+      "fiscal_year": 2020,
+      "revenue_budget": 5574039106.0,
+      "revenue_actual": 5465650356.89,
+      "spending_budget": 4036204765.0,
+      "spending_actual": 4195136207.02,
+      "revenue_variance": -108388749.11,
+      "revenue_variance_pct": -0.019445,
+      "spending_variance": 158931442.02,
+      "spending_variance_pct": 0.039376,
+      "operating_result_budget": 1537834341.0,
+      "operating_result_actual": 1270514149.87,
+      "spending_actual_yoy": 0.089205,
+      "revenue_actual_yoy": -0.061307
+    },
+    {
+      "fiscal_year": 2021,
+      "revenue_budget": 4856633035.0,
+      "revenue_actual": 5519430761.26,
+      "spending_budget": 4072992326.0,
+      "spending_actual": 4148908156.53,
+      "revenue_variance": 662797726.26,
+      "revenue_variance_pct": 0.136473,
+      "spending_variance": 75915830.53,
+      "spending_variance_pct": 0.018639,
+      "operating_result_budget": 783640709.0,
+      "operating_result_actual": 1370522604.73,
+      "spending_actual_yoy": -0.011019,
+      "revenue_actual_yoy": 0.00984
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue_budget": 5353482726.0,
+      "revenue_actual": 6184886418.19,
+      "spending_budget": 4284792430.0,
+      "spending_actual": 4412681424.75,
+      "revenue_variance": 831403692.19,
+      "revenue_variance_pct": 0.155301,
+      "spending_variance": 127888994.75,
+      "spending_variance_pct": 0.029847,
+      "operating_result_budget": 1068690296.0,
+      "operating_result_actual": 1772204993.44,
+      "spending_actual_yoy": 0.063577,
+      "revenue_actual_yoy": 0.120566
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue_budget": 6144189198.0,
+      "revenue_actual": 6105715379.04,
+      "spending_budget": 4747371428.0,
+      "spending_actual": 4727380328.45,
+      "revenue_variance": -38473818.96,
+      "revenue_variance_pct": -0.006262,
+      "spending_variance": -19991099.55,
+      "spending_variance_pct": -0.004211,
+      "operating_result_budget": 1396817770.0,
+      "operating_result_actual": 1378335050.59,
+      "spending_actual_yoy": 0.071317,
+      "revenue_actual_yoy": -0.012801
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue_budget": 6336809912.0,
+      "revenue_actual": 6266125800.44,
+      "spending_budget": 4831100094.0,
+      "spending_actual": 4865067540.04,
+      "revenue_variance": -70684111.56,
+      "revenue_variance_pct": -0.011155,
+      "spending_variance": 33967446.04,
+      "spending_variance_pct": 0.007031,
+      "operating_result_budget": 1505709818.0,
+      "operating_result_actual": 1401058260.4,
+      "spending_actual_yoy": 0.029125,
+      "revenue_actual_yoy": 0.026272
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue_budget": 6308981444.0,
+      "revenue_actual": 6566633187.09,
+      "spending_budget": 5029660390.0,
+      "spending_actual": 5139920662.13,
+      "revenue_variance": 257651743.09,
+      "revenue_variance_pct": 0.040839,
+      "spending_variance": 110260272.13,
+      "spending_variance_pct": 0.021922,
+      "operating_result_budget": 1279321054.0,
+      "operating_result_actual": 1426712524.96,
+      "spending_actual_yoy": 0.056495,
+      "revenue_actual_yoy": 0.047957
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue_budget": 6532908401.0,
+      "revenue_actual": 7396216818.74,
+      "spending_budget": 5265842098.0,
+      "spending_actual": 5344465468.5,
+      "revenue_variance": 863308417.74,
+      "revenue_variance_pct": 0.132148,
+      "spending_variance": 78623370.5,
+      "spending_variance_pct": 0.014931,
+      "operating_result_budget": 1267066303.0,
+      "operating_result_actual": 2051751350.24,
+      "spending_actual_yoy": 0.039795,
+      "revenue_actual_yoy": 0.126333
+    }
+  ],
+  "department_fy2026": [
+    {
+      "fiscal_year": 2026,
+      "department_code": "DPH",
+      "department": "DPH Public Health",
+      "org_group": "Community Health",
+      "budget": 1074796771.0,
+      "actual": 1138882149.85,
+      "variance": 64085378.85,
+      "variance_pct": 0.059626,
+      "variance_flag": "Over budget"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "HSA",
+      "department": "HSA Human Services Agency",
+      "org_group": "Human Welfare & Neighborhood Development",
+      "budget": 1149613444.0,
+      "actual": 1115573478.09,
+      "variance": -34039965.91,
+      "variance_pct": -0.02961,
+      "variance_flag": "Within tolerance"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "CRT",
+      "department": "CRT Superior Court",
+      "org_group": "Public Protection",
+      "budget": 33200508.0,
+      "actual": 49994442.62,
+      "variance": 16793934.62,
+      "variance_pct": 0.505834,
+      "variance_flag": "Over budget"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "POL",
+      "department": "POL Police",
+      "org_group": "Public Protection",
+      "budget": 725795180.0,
+      "actual": 741751363.21,
+      "variance": 15956183.21,
+      "variance_pct": 0.021984,
+      "variance_flag": "Within tolerance"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "FIR",
+      "department": "FIR Fire Department",
+      "org_group": "Public Protection",
+      "budget": 489957789.0,
+      "actual": 500788636.4,
+      "variance": 10830847.4,
+      "variance_pct": 0.022106,
+      "variance_flag": "Within tolerance"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "GEN",
+      "department": "GEN General City - Unallocated",
+      "org_group": "General City Responsibilities",
+      "budget": 163657762.0,
+      "actual": 172742620.78,
+      "variance": 9084858.78,
+      "variance_pct": 0.055511,
+      "variance_flag": "Over budget"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "CAT",
+      "department": "CAT City Attorney",
+      "org_group": "General Administration & Finance",
+      "budget": 116049123.0,
+      "actual": 124966022.92,
+      "variance": 8916899.92,
+      "variance_pct": 0.076837,
+      "variance_flag": "Over budget"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "WAR",
+      "department": "WAR War Memorial",
+      "org_group": "Culture & Recreation",
+      "budget": 9072505.0,
+      "actual": 460779.76,
+      "variance": -8611725.24,
+      "variance_pct": -0.949211,
+      "variance_flag": "Under budget"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "MYR",
+      "department": "MYR Mayor",
+      "org_group": "General Administration & Finance",
+      "budget": 68833664.0,
+      "actual": 60711116.56,
+      "variance": -8122547.44,
+      "variance_pct": -0.118003,
+      "variance_flag": "Under budget"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "DEC",
+      "department": "DEC Dept of Early Childhood",
+      "org_group": "Human Welfare & Neighborhood Development",
+      "budget": 40227232.0,
+      "actual": 34718578.11,
+      "variance": -5508653.89,
+      "variance_pct": -0.136938,
+      "variance_flag": "Under budget"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "HOM",
+      "department": "HOM Homelessness Services",
+      "org_group": "Human Welfare & Neighborhood Development",
+      "budget": 234557056.0,
+      "actual": 238661489.82,
+      "variance": 4104433.82,
+      "variance_pct": 0.017499,
+      "variance_flag": "Within tolerance"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "REC",
+      "department": "REC Recreation & Park Commsn",
+      "org_group": "Culture & Recreation",
+      "budget": 109984218.0,
+      "actual": 113812376.93,
+      "variance": 3828158.93,
+      "variance_pct": 0.034806,
+      "variance_flag": "Within tolerance"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "CPC",
+      "department": "CPC City Planning",
+      "org_group": "General Administration & Finance",
+      "budget": 40714674.0,
+      "actual": 44484097.49,
+      "variance": 3769423.49,
+      "variance_pct": 0.092581,
+      "variance_flag": "Over budget"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "DAT",
+      "department": "DAT District Attorney",
+      "org_group": "Public Protection",
+      "budget": 78465744.0,
+      "actual": 75434752.7,
+      "variance": -3030991.3,
+      "variance_pct": -0.038628,
+      "variance_flag": "Within tolerance"
+    },
+    {
+      "fiscal_year": 2026,
+      "department_code": "ADP",
+      "department": "ADP Adult Probation",
+      "org_group": "Public Protection",
+      "budget": 54584762.0,
+      "actual": 56944438.81,
+      "variance": 2359676.81,
+      "variance_pct": 0.04323,
+      "variance_flag": "Within tolerance"
+    }
+  ],
+  "flag_counts_fy2026": [
+    {
+      "variance_flag": "Over budget",
+      "departments": 5
+    },
+    {
+      "variance_flag": "Under budget",
+      "departments": 4
+    },
+    {
+      "variance_flag": "Within tolerance",
+      "departments": 33
+    }
+  ],
+  "cost_categories": [
+    {
+      "character": "Salaries",
+      "actual_fy2019": 1551268823.97,
+      "actual_fy2026": 2215848348.57,
+      "budget_fy2026": 2202862309.0,
+      "variance_fy2026": 12986039.57,
+      "share_fy2026": 0.414606,
+      "cagr_fy2019_fy2026": 0.052257
+    },
+    {
+      "character": "Non-Personnel Services",
+      "actual_fy2019": 729127772.3,
+      "actual_fy2026": 881090892.34,
+      "budget_fy2026": 739763249.0,
+      "variance_fy2026": 141327643.34,
+      "share_fy2026": 0.16486,
+      "cagr_fy2019_fy2026": 0.027414
+    },
+    {
+      "character": "Mandatory Fringe Benefits",
+      "actual_fy2019": 641821701.76,
+      "actual_fy2026": 817023759.81,
+      "budget_fy2026": 821143527.0,
+      "variance_fy2026": -4119767.19,
+      "share_fy2026": 0.152873,
+      "cagr_fy2019_fy2026": 0.035081
+    },
+    {
+      "character": "Aid Payments",
+      "actual_fy2019": 318252639.38,
+      "actual_fy2026": 522812619.02,
+      "budget_fy2026": 524764772.0,
+      "variance_fy2026": -1952152.98,
+      "share_fy2026": 0.097823,
+      "cagr_fy2019_fy2026": 0.073486
+    },
+    {
+      "character": "Services Of Other Depts",
+      "actual_fy2019": 282080459.35,
+      "actual_fy2026": 442391261.41,
+      "budget_fy2026": 450423835.0,
+      "variance_fy2026": -8032573.59,
+      "share_fy2026": 0.082776,
+      "cagr_fy2019_fy2026": 0.066397
+    },
+    {
+      "character": "City Grant Program",
+      "actual_fy2019": 204178456.28,
+      "actual_fy2026": 349658482.61,
+      "budget_fy2026": 377447202.0,
+      "variance_fy2026": -27788719.39,
+      "share_fy2026": 0.065424,
+      "cagr_fy2019_fy2026": 0.079882
+    },
+    {
+      "character": "Materials & Supplies",
+      "actual_fy2019": 48556784.69,
+      "actual_fy2026": 61853557.92,
+      "budget_fy2026": 60572063.0,
+      "variance_fy2026": 1281494.92,
+      "share_fy2026": 0.011573,
+      "cagr_fy2019_fy2026": 0.035181
+    },
+    {
+      "character": "Overhead and Allocations",
+      "actual_fy2019": 38564880.25,
+      "actual_fy2026": 39979045.66,
+      "budget_fy2026": 40592482.0,
+      "variance_fy2026": -613436.34,
+      "share_fy2026": 0.00748,
+      "cagr_fy2019_fy2026": 0.005158
+    },
+    {
+      "character": "Capital Outlay",
+      "actual_fy2019": 10173295.42,
+      "actual_fy2026": 8807803.97,
+      "budget_fy2026": 5241348.0,
+      "variance_fy2026": 3566455.97,
+      "share_fy2026": 0.001648,
+      "cagr_fy2019_fy2026": -0.020379
+    },
+    {
+      "character": "Aid Assistance",
+      "actual_fy2019": 26995611.06,
+      "actual_fy2026": 4365488.95,
+      "budget_fy2026": 7182169.0,
+      "variance_fy2026": -2816680.05,
+      "share_fy2026": 0.000817,
+      "cagr_fy2019_fy2026": -0.229163
+    },
+    {
+      "character": "Other Expenses-Non Expend Type",
+      "actual_fy2019": null,
+      "actual_fy2026": 350831.52,
+      "budget_fy2026": 0.0,
+      "variance_fy2026": 350831.52,
+      "share_fy2026": 6.6e-05,
+      "cagr_fy2019_fy2026": null
+    },
+    {
+      "character": "Fiduciary-Benefit Payments",
+      "actual_fy2019": 147005.45,
+      "actual_fy2026": 259636.0,
+      "budget_fy2026": 0.0,
+      "variance_fy2026": 259636.0,
+      "share_fy2026": 4.9e-05,
+      "cagr_fy2019_fy2026": 0.084651
+    },
+    {
+      "character": "Programmatic Projects",
+      "actual_fy2019": 386313.11,
+      "actual_fy2026": 13750.0,
+      "budget_fy2026": 0.0,
+      "variance_fy2026": 13750.0,
+      "share_fy2026": 3e-06,
+      "cagr_fy2019_fy2026": -0.379057
+    },
+    {
+      "character": "Debt Service",
+      "actual_fy2019": 2642.86,
+      "actual_fy2026": 9990.72,
+      "budget_fy2026": 35839142.0,
+      "variance_fy2026": -35829151.28,
+      "share_fy2026": 2e-06,
+      "cagr_fy2019_fy2026": 0.209214
+    },
+    {
+      "character": "Other Support/Care of Persons",
+      "actual_fy2019": 250.0,
+      "actual_fy2026": 0.0,
+      "budget_fy2026": 10000.0,
+      "variance_fy2026": -10000.0,
+      "share_fy2026": 0.0,
+      "cagr_fy2019_fy2026": -1.0
+    }
+  ],
+  "revenue_accuracy": [
+    {
+      "revenue_source": "Property Taxes",
+      "years": 8,
+      "budget_fy2026": 2437000000.0,
+      "actual_fy2026": 2526171154.71,
+      "mape": 0.089496,
+      "mean_bias": 0.089496,
+      "worst_under": 0.006297,
+      "worst_over": 0.299943,
+      "cumulative_variance": 1401926041.59
+    },
+    {
+      "revenue_source": "Business Taxes",
+      "years": 8,
+      "budget_fy2026": 1139250000.0,
+      "actual_fy2026": 1370775118.81,
+      "mape": 0.115997,
+      "mean_bias": 0.005191,
+      "worst_under": -0.217314,
+      "worst_over": 0.203226,
+      "cumulative_variance": 76017412.18
+    },
+    {
+      "revenue_source": "Other Local Taxes",
+      "years": 8,
+      "budget_fy2026": 1002170000.0,
+      "actual_fy2026": 1264109837.23,
+      "mape": 0.159228,
+      "mean_bias": 0.082924,
+      "worst_under": -0.1295,
+      "worst_over": 0.434304,
+      "cumulative_variance": 530040708.46
+    },
+    {
+      "revenue_source": "Intergovernmental: State",
+      "years": 8,
+      "budget_fy2026": 908294696.0,
+      "actual_fy2026": 997374907.61,
+      "mape": 0.086594,
+      "mean_bias": 0.086594,
+      "worst_under": 0.013966,
+      "worst_over": 0.158581,
+      "cumulative_variance": 584229134.25
+    },
+    {
+      "revenue_source": "Intergovernmental: Federal",
+      "years": 8,
+      "budget_fy2026": 456257291.0,
+      "actual_fy2026": 334721230.83,
+      "mape": 0.471797,
+      "mean_bias": 0.119682,
+      "worst_under": -0.464442,
+      "worst_over": 1.178387,
+      "cumulative_variance": 48636415.88
+    },
+    {
+      "revenue_source": "Charges for Services",
+      "years": 8,
+      "budget_fy2026": 386998593.0,
+      "actual_fy2026": 456649482.53,
+      "mape": 0.073282,
+      "mean_bias": 0.013987,
+      "worst_under": -0.125109,
+      "worst_over": 0.179977,
+      "cumulative_variance": 61490344.73
+    },
+    {
+      "revenue_source": "Interest & Investment Income",
+      "years": 8,
+      "budget_fy2026": 151881895.0,
+      "actual_fy2026": 184855335.79,
+      "mape": 0.663161,
+      "mean_bias": 0.645869,
+      "worst_under": -0.069168,
+      "worst_over": 2.205055,
+      "cumulative_variance": 272580356.08
+    },
+    {
+      "revenue_source": "Licenses, Permits,& Franchises",
+      "years": 8,
+      "budget_fy2026": 22280957.0,
+      "actual_fy2026": 24337698.84,
+      "mape": 0.090756,
+      "mean_bias": -0.022559,
+      "worst_under": -0.169622,
+      "worst_over": 0.108539,
+      "cumulative_variance": -5315598.24
+    },
+    {
+      "revenue_source": "Rents & Concessions",
+      "years": 8,
+      "budget_fy2026": 17673791.0,
+      "actual_fy2026": 19030504.48,
+      "mape": 0.163431,
+      "mean_bias": -0.135043,
+      "worst_under": -0.563016,
+      "worst_over": 0.076764,
+      "cumulative_variance": -13480396.2
+    },
+    {
+      "revenue_source": "Fines, Forfeiture, & Penalties",
+      "years": 8,
+      "budget_fy2026": 6017823.0,
+      "actual_fy2026": 209627888.9,
+      "mape": 4.68244,
+      "mean_bias": 4.68244,
+      "worst_under": 0.028103,
+      "worst_over": 33.834506,
+      "cumulative_variance": 214768341.11
+    },
+    {
+      "revenue_source": "Other Revenues",
+      "years": 8,
+      "budget_fy2026": 3314048.0,
+      "actual_fy2026": 7187657.68,
+      "mape": 1.208626,
+      "mean_bias": 1.116968,
+      "worst_under": -0.333352,
+      "worst_over": 5.205772,
+      "cumulative_variance": 44263482.76
+    },
+    {
+      "revenue_source": "Intergovernmental: Other",
+      "years": 8,
+      "budget_fy2026": 1769307.0,
+      "actual_fy2026": 1376001.33,
+      "mape": 0.326342,
+      "mean_bias": -0.2924,
+      "worst_under": -0.455856,
+      "worst_over": 0.135769,
+      "cumulative_variance": -4033597.46
+    },
+    {
+      "revenue_source": "Other Financing Sources",
+      "years": 1,
+      "budget_fy2026": null,
+      "actual_fy2026": null,
+      "mape": 1.0,
+      "mean_bias": -1.0,
+      "worst_under": -1.0,
+      "worst_over": -1.0,
+      "cumulative_variance": -87000.0
+    }
+  ],
+  "overtime_by_year": [
+    {
+      "fiscal_year": 2019,
+      "ot_budget": 79192982.0,
+      "ot_actual": 92458129.42,
+      "ot_variance": 13265147.42,
+      "ot_variance_pct": 0.167504,
+      "perm_budget": 1412437570.0,
+      "perm_actual": 1373695320.17,
+      "perm_variance": -38742249.83,
+      "ot_share_of_salaries": 0.059602
+    },
+    {
+      "fiscal_year": 2020,
+      "ot_budget": 81359796.0,
+      "ot_actual": 100829849.07,
+      "ot_variance": 19470053.07,
+      "ot_variance_pct": 0.239308,
+      "perm_budget": 1463740998.0,
+      "perm_actual": 1384207889.93,
+      "perm_variance": -79533108.07,
+      "ot_share_of_salaries": 0.061467
+    },
+    {
+      "fiscal_year": 2021,
+      "ot_budget": 61158223.0,
+      "ot_actual": 102328031.62,
+      "ot_variance": 41169808.62,
+      "ot_variance_pct": 0.673169,
+      "perm_budget": 1440852716.0,
+      "perm_actual": 1410214897.94,
+      "perm_variance": -30637818.06,
+      "ot_share_of_salaries": 0.061522
+    },
+    {
+      "fiscal_year": 2022,
+      "ot_budget": 64647644.0,
+      "ot_actual": 172111649.09,
+      "ot_variance": 107464005.09,
+      "ot_variance_pct": 1.662304,
+      "perm_budget": 1541729895.0,
+      "perm_actual": 1425867636.78,
+      "perm_variance": -115862258.22,
+      "ot_share_of_salaries": 0.097767
+    },
+    {
+      "fiscal_year": 2023,
+      "ot_budget": 108529028.0,
+      "ot_actual": 202186029.54,
+      "ot_variance": 93657001.54,
+      "ot_variance_pct": 0.862967,
+      "perm_budget": 1691172798.0,
+      "perm_actual": 1499628806.58,
+      "perm_variance": -191543991.42,
+      "ot_share_of_salaries": 0.106987
+    },
+    {
+      "fiscal_year": 2024,
+      "ot_budget": 119615321.0,
+      "ot_actual": 208395785.04,
+      "ot_variance": 88780464.04,
+      "ot_variance_pct": 0.742216,
+      "perm_budget": 1759708624.0,
+      "perm_actual": 1588700793.09,
+      "perm_variance": -171007830.91,
+      "ot_share_of_salaries": 0.10444
+    },
+    {
+      "fiscal_year": 2025,
+      "ot_budget": 129126384.0,
+      "ot_actual": 220492792.76,
+      "ot_variance": 91366408.76,
+      "ot_variance_pct": 0.707574,
+      "perm_budget": 1823916584.0,
+      "perm_actual": 1692170259.02,
+      "perm_variance": -131746324.98,
+      "ot_share_of_salaries": 0.103338
+    },
+    {
+      "fiscal_year": 2026,
+      "ot_budget": 170874869.0,
+      "ot_actual": 217385068.27,
+      "ot_variance": 46510199.27,
+      "ot_variance_pct": 0.272189,
+      "perm_budget": 1861167984.0,
+      "perm_actual": 1776127008.37,
+      "perm_variance": -85040975.63,
+      "ot_share_of_salaries": 0.098105
+    }
+  ],
+  "overtime_by_department": [
+    {
+      "department_code": "POL",
+      "department": "POL Police",
+      "ot_budget_8yr": 244999108.0,
+      "ot_actual_8yr": 470591864.54,
+      "ot_overrun_8yr": 225592756.54,
+      "ot_overrun_fy2026": 23061613.94,
+      "years_over_budget": 7,
+      "share_of_total_overrun": 0.449672
+    },
+    {
+      "department_code": "SHF",
+      "department": "SHF Sheriff",
+      "ot_budget_8yr": 113914437.0,
+      "ot_actual_8yr": 235618245.32,
+      "ot_overrun_8yr": 121703808.32,
+      "ot_overrun_fy2026": 13773578.01,
+      "years_over_budget": 8,
+      "share_of_total_overrun": 0.242591
+    },
+    {
+      "department_code": "FIR",
+      "department": "FIR Fire Department",
+      "ot_budget_8yr": 329886979.0,
+      "ot_actual_8yr": 429491687.99,
+      "ot_overrun_8yr": 99604708.99,
+      "ot_overrun_fy2026": 7888894.55,
+      "years_over_budget": 7,
+      "share_of_total_overrun": 0.198541
+    },
+    {
+      "department_code": "DPH",
+      "department": "DPH Public Health",
+      "ot_budget_8yr": 20955486.0,
+      "ot_actual_8yr": 37131732.34,
+      "ot_overrun_8yr": 16176246.34,
+      "ot_overrun_fy2026": 463109.17,
+      "years_over_budget": 7,
+      "share_of_total_overrun": 0.032244
+    },
+    {
+      "department_code": "HSA",
+      "department": "HSA Human Services Agency",
+      "ot_budget_8yr": 17554970.0,
+      "ot_actual_8yr": 30773956.68,
+      "ot_overrun_8yr": 13218986.68,
+      "ot_overrun_fy2026": 739622.35,
+      "years_over_budget": 7,
+      "share_of_total_overrun": 0.026349
+    },
+    {
+      "department_code": "DEM",
+      "department": "DEM Emergency Management",
+      "ot_budget_8yr": 43233009.0,
+      "ot_actual_8yr": 51339266.27,
+      "ot_overrun_8yr": 8106257.27,
+      "ot_overrun_fy2026": -394532.22,
+      "years_over_budget": 6,
+      "share_of_total_overrun": 0.016158
+    },
+    {
+      "department_code": "DPW",
+      "department": "DPW Public Works",
+      "ot_budget_8yr": 11853030.0,
+      "ot_actual_8yr": 17537624.09,
+      "ot_overrun_8yr": 5684594.09,
+      "ot_overrun_fy2026": 1024728.23,
+      "years_over_budget": 6,
+      "share_of_total_overrun": 0.011331
+    },
+    {
+      "department_code": "REC",
+      "department": "REC Recreation & Park Commsn",
+      "ot_budget_8yr": 8374204.0,
+      "ot_actual_8yr": 12250598.34,
+      "ot_overrun_8yr": 3876394.34,
+      "ot_overrun_fy2026": 521768.04,
+      "years_over_budget": 8,
+      "share_of_total_overrun": 0.007727
+    },
+    {
+      "department_code": "FAM",
+      "department": "FAM Fine Arts Museum",
+      "ot_budget_8yr": 1354143.0,
+      "ot_actual_8yr": 5225975.66,
+      "ot_overrun_8yr": 3871832.66,
+      "ot_overrun_fy2026": 227503.49,
+      "years_over_budget": 8,
+      "share_of_total_overrun": 0.007718
+    },
+    {
+      "department_code": "ADM",
+      "department": "ADM GSA - City Administrator",
+      "ot_budget_8yr": 2251790.0,
+      "ot_actual_8yr": 4529373.26,
+      "ot_overrun_8yr": 2277583.26,
+      "ot_overrun_fy2026": 21570.24,
+      "years_over_budget": 8,
+      "share_of_total_overrun": 0.00454
+    }
+  ],
+  "persistent_variance": [
+    {
+      "department_code": "DPH",
+      "department": "DPH Public Health",
+      "org_group": "Community Health",
+      "years_budgeted": 8,
+      "avg_budget": 893455818.0,
+      "years_over": 6,
+      "years_under": 2,
+      "avg_variance_pct": 0.051397,
+      "avg_abs_variance_pct": 0.071945,
+      "cumulative_variance": 339602816.63,
+      "pattern": "Persistently over"
+    },
+    {
+      "department_code": "FIR",
+      "department": "FIR Fire Department",
+      "org_group": "Public Protection",
+      "years_budgeted": 8,
+      "avg_budget": 419219919.63,
+      "years_over": 8,
+      "years_under": 0,
+      "avg_variance_pct": 0.047259,
+      "avg_abs_variance_pct": 0.047259,
+      "cumulative_variance": 149139484.07,
+      "pattern": "Persistently over"
+    },
+    {
+      "department_code": "HSA",
+      "department": "HSA Human Services Agency",
+      "org_group": "Human Welfare & Neighborhood Development",
+      "years_budgeted": 8,
+      "avg_budget": 969150455.25,
+      "years_over": 6,
+      "years_under": 2,
+      "avg_variance_pct": 0.018692,
+      "avg_abs_variance_pct": 0.028238,
+      "cumulative_variance": 135518497.9,
+      "pattern": "Persistently over"
+    },
+    {
+      "department_code": "CRT",
+      "department": "CRT Superior Court",
+      "org_group": "Public Protection",
+      "years_budgeted": 8,
+      "avg_budget": 32943392.13,
+      "years_over": 8,
+      "years_under": 0,
+      "avg_variance_pct": 0.498501,
+      "avg_abs_variance_pct": 0.498501,
+      "cumulative_variance": 131262924.04,
+      "pattern": "Persistently over"
+    },
+    {
+      "department_code": "POL",
+      "department": "POL Police",
+      "org_group": "Public Protection",
+      "years_budgeted": 8,
+      "avg_budget": 618726885.75,
+      "years_over": 7,
+      "years_under": 1,
+      "avg_variance_pct": 0.021648,
+      "avg_abs_variance_pct": 0.026765,
+      "cumulative_variance": 107264518.87,
+      "pattern": "Persistently over"
+    },
+    {
+      "department_code": "DPW",
+      "department": "DPW Public Works",
+      "org_group": "Public Works, Transportation & Commerce",
+      "years_budgeted": 8,
+      "avg_budget": 75870259.75,
+      "years_over": 6,
+      "years_under": 2,
+      "avg_variance_pct": 0.29706,
+      "avg_abs_variance_pct": 0.309947,
+      "cumulative_variance": 66095508.75,
+      "pattern": "Persistently over"
+    },
+    {
+      "department_code": "CAT",
+      "department": "CAT City Attorney",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 95205886.63,
+      "years_over": 8,
+      "years_under": 0,
+      "avg_variance_pct": 0.061466,
+      "avg_abs_variance_pct": 0.061466,
+      "cumulative_variance": 47290222.97,
+      "pattern": "Persistently over"
+    },
+    {
+      "department_code": "SHF",
+      "department": "SHF Sheriff",
+      "org_group": "Public Protection",
+      "years_budgeted": 8,
+      "avg_budget": 243948069.13,
+      "years_over": 5,
+      "years_under": 3,
+      "avg_variance_pct": 0.006738,
+      "avg_abs_variance_pct": 0.025918,
+      "cumulative_variance": 12870833.81,
+      "pattern": "Mixed"
+    },
+    {
+      "department_code": "CON",
+      "department": "CON Controller",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 20016340.88,
+      "years_over": 4,
+      "years_under": 4,
+      "avg_variance_pct": 0.018608,
+      "avg_abs_variance_pct": 0.035859,
+      "cumulative_variance": 2909569.08,
+      "pattern": "Mixed"
+    },
+    {
+      "department_code": "ADP",
+      "department": "ADP Adult Probation",
+      "org_group": "Public Protection",
+      "years_budgeted": 8,
+      "avg_budget": 45404159.25,
+      "years_over": 5,
+      "years_under": 3,
+      "avg_variance_pct": 0.010672,
+      "avg_abs_variance_pct": 0.056327,
+      "cumulative_variance": 2846858.34,
+      "pattern": "Mixed"
+    },
+    {
+      "department_code": "AAM",
+      "department": "AAM Asian Art Museum",
+      "org_group": "Culture & Recreation",
+      "years_budgeted": 8,
+      "avg_budget": 10125077.63,
+      "years_over": 6,
+      "years_under": 2,
+      "avg_variance_pct": 0.021175,
+      "avg_abs_variance_pct": 0.035095,
+      "cumulative_variance": 1711109.77,
+      "pattern": "Persistently over"
+    },
+    {
+      "department_code": "FAM",
+      "department": "FAM Fine Arts Museum",
+      "org_group": "Culture & Recreation",
+      "years_budgeted": 8,
+      "avg_budget": 18693568.88,
+      "years_over": 6,
+      "years_under": 2,
+      "avg_variance_pct": 0.010578,
+      "avg_abs_variance_pct": 0.021822,
+      "cumulative_variance": 1650979.65,
+      "pattern": "Persistently over"
+    },
+    {
+      "department_code": "PDR",
+      "department": "PDR Public Defender",
+      "org_group": "Public Protection",
+      "years_budgeted": 8,
+      "avg_budget": 47190774.5,
+      "years_over": 1,
+      "years_under": 7,
+      "avg_variance_pct": -0.002542,
+      "avg_abs_variance_pct": 0.010373,
+      "cumulative_variance": -488738.56,
+      "pattern": "Persistently under"
+    },
+    {
+      "department_code": "REC",
+      "department": "REC Recreation & Park Commsn",
+      "org_group": "Culture & Recreation",
+      "years_budgeted": 8,
+      "avg_budget": 94418688.0,
+      "years_over": 5,
+      "years_under": 3,
+      "avg_variance_pct": 0.00024,
+      "avg_abs_variance_pct": 0.020755,
+      "cumulative_variance": -635100.88,
+      "pattern": "Mixed"
+    },
+    {
+      "department_code": "WOM",
+      "department": "WOM Status of Women",
+      "org_group": "Human Welfare & Neighborhood Development",
+      "years_budgeted": 7,
+      "avg_budget": 11311945.71,
+      "years_over": 2,
+      "years_under": 5,
+      "avg_variance_pct": -0.011288,
+      "avg_abs_variance_pct": 0.023127,
+      "cumulative_variance": -817234.23,
+      "pattern": "Mixed"
+    },
+    {
+      "department_code": "ADM",
+      "department": "ADM GSA - City Administrator",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 78858438.13,
+      "years_over": 4,
+      "years_under": 4,
+      "avg_variance_pct": -0.002598,
+      "avg_abs_variance_pct": 0.021769,
+      "cumulative_variance": -2142741.93,
+      "pattern": "Mixed"
+    },
+    {
+      "department_code": "DAT",
+      "department": "DAT District Attorney",
+      "org_group": "Public Protection",
+      "years_budgeted": 8,
+      "avg_budget": 65149348.25,
+      "years_over": 4,
+      "years_under": 4,
+      "avg_variance_pct": -0.002759,
+      "avg_abs_variance_pct": 0.019233,
+      "cumulative_variance": -2838881.6,
+      "pattern": "Mixed"
+    },
+    {
+      "department_code": "BOS",
+      "department": "BOS Board of Supervisors",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 20265104.88,
+      "years_over": 2,
+      "years_under": 6,
+      "avg_variance_pct": -0.020247,
+      "avg_abs_variance_pct": 0.027801,
+      "cumulative_variance": -2957519.9,
+      "pattern": "Persistently under"
+    },
+    {
+      "department_code": "ASR",
+      "department": "ASR Assessor - Recorder",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 28295566.88,
+      "years_over": 2,
+      "years_under": 6,
+      "avg_variance_pct": -0.019853,
+      "avg_abs_variance_pct": 0.023054,
+      "cumulative_variance": -4534292.59,
+      "pattern": "Persistently under"
+    },
+    {
+      "department_code": "HSS",
+      "department": "HSS Health Service System",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 12593757.88,
+      "years_over": 0,
+      "years_under": 8,
+      "avg_variance_pct": -0.050617,
+      "avg_abs_variance_pct": 0.050617,
+      "cumulative_variance": -5091447.15,
+      "pattern": "Persistently under"
+    },
+    {
+      "department_code": "DEM",
+      "department": "DEM Emergency Management",
+      "org_group": "Public Protection",
+      "years_budgeted": 8,
+      "avg_budget": 67094255.88,
+      "years_over": 3,
+      "years_under": 5,
+      "avg_variance_pct": -0.009756,
+      "avg_abs_variance_pct": 0.036926,
+      "cumulative_variance": -6796746.8,
+      "pattern": "Mixed"
+    },
+    {
+      "department_code": "HRD",
+      "department": "HRD Human Resources",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 26068699.25,
+      "years_over": 0,
+      "years_under": 8,
+      "avg_variance_pct": -0.0373,
+      "avg_abs_variance_pct": 0.0373,
+      "cumulative_variance": -7797098.09,
+      "pattern": "Persistently under"
+    },
+    {
+      "department_code": "REG",
+      "department": "REG Elections",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 24243168.38,
+      "years_over": 4,
+      "years_under": 4,
+      "avg_variance_pct": -0.049847,
+      "avg_abs_variance_pct": 0.087265,
+      "cumulative_variance": -8548238.01,
+      "pattern": "Mixed"
+    },
+    {
+      "department_code": "TTX",
+      "department": "TTX Treasurer-Tax Collector",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 27370579.75,
+      "years_over": 0,
+      "years_under": 8,
+      "avg_variance_pct": -0.057307,
+      "avg_abs_variance_pct": 0.057307,
+      "cumulative_variance": -12801999.79,
+      "pattern": "Persistently under"
+    },
+    {
+      "department_code": "HOM",
+      "department": "HOM Homelessness Services",
+      "org_group": "Human Welfare & Neighborhood Development",
+      "years_budgeted": 8,
+      "avg_budget": 220086821.0,
+      "years_over": 3,
+      "years_under": 5,
+      "avg_variance_pct": -0.00924,
+      "avg_abs_variance_pct": 0.016761,
+      "cumulative_variance": -13904309.73,
+      "pattern": "Mixed"
+    },
+    {
+      "department_code": "CPC",
+      "department": "CPC City Planning",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 45370520.13,
+      "years_over": 1,
+      "years_under": 7,
+      "avg_variance_pct": -0.051876,
+      "avg_abs_variance_pct": 0.075022,
+      "cumulative_variance": -20004787.5,
+      "pattern": "Persistently under"
+    },
+    {
+      "department_code": "MYR",
+      "department": "MYR Mayor",
+      "org_group": "General Administration & Finance",
+      "years_budgeted": 8,
+      "avg_budget": 17776132.75,
+      "years_over": 0,
+      "years_under": 8,
+      "avg_variance_pct": -0.164213,
+      "avg_abs_variance_pct": 0.164213,
+      "cumulative_variance": -23566927.87,
+      "pattern": "Persistently under"
+    },
+    {
+      "department_code": "JUV",
+      "department": "JUV Juvenile Probation",
+      "org_group": "Public Protection",
+      "years_budgeted": 8,
+      "avg_budget": 31441801.75,
+      "years_over": 0,
+      "years_under": 8,
+      "avg_variance_pct": -0.113942,
+      "avg_abs_variance_pct": 0.113942,
+      "cumulative_variance": -29085069.76,
+      "pattern": "Persistently under"
+    },
+    {
+      "department_code": "GEN",
+      "department": "GEN General City - Unallocated",
+      "org_group": "General City Responsibilities",
+      "years_budgeted": 8,
+      "avg_budget": 157552158.13,
+      "years_over": 4,
+      "years_under": 4,
+      "avg_variance_pct": -0.031319,
+      "avg_abs_variance_pct": 0.093722,
+      "cumulative_variance": -36962722.04,
+      "pattern": "Mixed"
+    }
+  ],
+  "all_funds_fy2026": [
+    {
+      "fund_type": "Enterprise Funds",
+      "revenue_actual": 9163974777.79,
+      "spending_actual": 10052408387.67,
+      "operating_result": -888433609.88
+    },
+    {
+      "fund_type": "General Fund",
+      "revenue_actual": 7429574112.61,
+      "spending_actual": 6450563444.48,
+      "operating_result": 979010668.13
+    },
+    {
+      "fund_type": "Special Revenue Funds",
+      "revenue_actual": 2341625576.12,
+      "spending_actual": 3063059237.52,
+      "operating_result": -721433661.4
+    },
+    {
+      "fund_type": "Debt Service Funds",
+      "revenue_actual": 402878954.88,
+      "spending_actual": 429687560.22,
+      "operating_result": -26808605.34
+    },
+    {
+      "fund_type": "Capital Projects Funds",
+      "revenue_actual": 283089699.63,
+      "spending_actual": 235164356.48,
+      "operating_result": 47925343.15
+    },
+    {
+      "fund_type": "Internal Service Funds",
+      "revenue_actual": 1782409.88,
+      "spending_actual": 222061165.0,
+      "operating_result": -220278755.12
+    },
+    {
+      "fund_type": "Permanent Fund",
+      "revenue_actual": 3499259.14,
+      "spending_actual": 168499.94,
+      "operating_result": 3330759.2
+    },
+    {
+      "fund_type": "Pension, Other Employee and Ot",
+      "revenue_actual": 0.0,
+      "spending_actual": 0.0,
+      "operating_result": 0.0
+    },
+    {
+      "fund_type": "Component Units",
+      "revenue_actual": 0.0,
+      "spending_actual": 0.0,
+      "operating_result": 0.0
+    },
+    {
+      "fund_type": "Agency Funds",
+      "revenue_actual": 0.0,
+      "spending_actual": 0.0,
+      "operating_result": 0.0
+    },
+    {
+      "fund_type": "Investment Trust Fund",
+      "revenue_actual": 0.0,
+      "spending_actual": 0.0,
+      "operating_result": 0.0
+    }
+  ],
+  "bridge_fy2026": [
+    {
+      "bridge_step": "DPH Public Health",
+      "step_order": 1,
+      "variance": 64085378.85
+    },
+    {
+      "bridge_step": "HSA Human Services Agency",
+      "step_order": 2,
+      "variance": -34039965.91
+    },
+    {
+      "bridge_step": "CRT Superior Court",
+      "step_order": 3,
+      "variance": 16793934.62
+    },
+    {
+      "bridge_step": "POL Police",
+      "step_order": 4,
+      "variance": 15956183.21
+    },
+    {
+      "bridge_step": "FIR Fire Department",
+      "step_order": 5,
+      "variance": 10830847.4
+    },
+    {
+      "bridge_step": "GEN General City - Unallocated",
+      "step_order": 6,
+      "variance": 9084858.78
+    },
+    {
+      "bridge_step": "CAT City Attorney",
+      "step_order": 7,
+      "variance": 8916899.92
+    },
+    {
+      "bridge_step": "WAR War Memorial",
+      "step_order": 8,
+      "variance": -8611725.24
+    },
+    {
+      "bridge_step": "All other departments",
+      "step_order": 9,
+      "variance": -4393041.13
+    }
+  ],
+  "personnel_mix": [
+    {
+      "fiscal_year": 2019,
+      "personnel_actual": 2193090525.73,
+      "non_personnel_actual": 1658466110.15,
+      "personnel_share": 0.569404,
+      "fringe_actual": 641821701.76,
+      "fringe_to_salary_ratio": 0.41374
+    },
+    {
+      "fiscal_year": 2020,
+      "personnel_actual": 2346260635.52,
+      "non_personnel_actual": 1848875571.5,
+      "personnel_share": 0.559281,
+      "fringe_actual": 705868440.28,
+      "fringe_to_salary_ratio": 0.430305
+    },
+    {
+      "fiscal_year": 2021,
+      "personnel_actual": 2414186932.33,
+      "non_personnel_actual": 1734721224.2,
+      "personnel_share": 0.581885,
+      "fringe_actual": 750918159.27,
+      "fringe_to_salary_ratio": 0.451471
+    },
+    {
+      "fiscal_year": 2022,
+      "personnel_actual": 2496844334.16,
+      "non_personnel_actual": 1915837090.59,
+      "personnel_share": 0.565834,
+      "fringe_actual": 736414088.52,
+      "fringe_to_salary_ratio": 0.418315
+    },
+    {
+      "fiscal_year": 2023,
+      "personnel_actual": 2635777127.39,
+      "non_personnel_actual": 2091603201.06,
+      "personnel_share": 0.557556,
+      "fringe_actual": 745949835.76,
+      "fringe_to_salary_ratio": 0.394719
+    },
+    {
+      "fiscal_year": 2024,
+      "personnel_actual": 2724738922.5,
+      "non_personnel_actual": 2140328617.54,
+      "personnel_share": 0.560062,
+      "fringe_actual": 729378468.59,
+      "fringe_to_salary_ratio": 0.365537
+    },
+    {
+      "fiscal_year": 2025,
+      "personnel_actual": 2917593326.33,
+      "non_personnel_actual": 2222327335.8,
+      "personnel_share": 0.567634,
+      "fringe_actual": 783893778.35,
+      "fringe_to_salary_ratio": 0.367387
+    },
+    {
+      "fiscal_year": 2026,
+      "personnel_actual": 3032872108.38,
+      "non_personnel_actual": 2311593360.12,
+      "personnel_share": 0.567479,
+      "fringe_actual": 817023759.81,
+      "fringe_to_salary_ratio": 0.368718
+    }
+  ],
+  "validation": [
+    {
+      "check_name": "staged budget rows = raw rows",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "staged actual rows = raw rows",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "no NULL keys in staged budget",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "no NULL keys in staged actuals",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "only complete fiscal years FY2019-FY2026 loaded",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "side is Revenue or Spending",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "adopted budget balanced each year within $10 (revenue = spending, all funds)",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "DQ fiscal years where the adopted budget is off balance by $1-$10 (source rounding)",
+      "severity": "warn",
+      "failures": 1
+    },
+    {
+      "check_name": "fact grain unique",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "fact budget total = staged budget total (to the cent)",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "fact actual total = staged actuals excl. related govt units (to the cent)",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "fact.department_code in dim_department",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "fact account in dim_account",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "fact.fiscal_year in dim_fiscal_year",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "dimension keys unique",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "variance = actual - budget on every line",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "a01 spending actual = core-scope fact total",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "a02 department variances sum to a01 spending variance (each year)",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "a09 bridge steps sum to FY2026 spending variance",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "a03 cost categories sum to FY2026 core spending",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "a06 overtime overrun by department sums to a05 total",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "no core-scope department budget is more than 50% above its actual (allocation leak guard)",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "internal allocations (GFSUP) net to zero per fiscal year",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "DQ actual rows flagged related government unit (excluded)",
+      "severity": "warn",
+      "failures": 6300
+    },
+    {
+      "check_name": "DQ negative actual lines (refunds, reversals; kept)",
+      "severity": "warn",
+      "failures": 13365
+    },
+    {
+      "check_name": "DQ core spending lines with actuals but no budget",
+      "severity": "warn",
+      "failures": 2702
+    },
+    {
+      "check_name": "DQ department codes whose name changed in the period",
+      "severity": "warn",
+      "failures": 0
+    }
+  ]
+}

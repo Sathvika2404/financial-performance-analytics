@@ -1,0 +1,8 @@
+# Python 3.12 or 3.13. Tested with 3.12.2 on Windows 11.
+duckdb==2.0.1
+pandas==3.1.2
+pyarrow==27.0.0
+numpy==2.5.5
+pytest==9.2.0
+# Excel builder and verifier only (Windows with Excel installed):
+pywin32==312; sys_platform == "win32"
