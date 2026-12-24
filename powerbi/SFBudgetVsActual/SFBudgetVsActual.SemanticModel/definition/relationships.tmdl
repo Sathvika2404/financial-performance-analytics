@@ -1,0 +1,11 @@
+relationship b9b50e9f-998d-ba4a-ebc2-659e8219ea29
+	fromColumn: fact_gf_operating.account_key
+	toColumn: dim_account.account_key
+
+relationship 2b47f844-5fa4-20fd-6c9a-913ccd0e1f70
+	fromColumn: fact_gf_operating.department_code
+	toColumn: dim_department.department_code
+
+relationship 5b6bb5b5-3d53-cbba-91ca-d6c13dbe2e2e
+	fromColumn: fact_gf_operating.fiscal_year
+	toColumn: dim_fiscal_year.fiscal_year

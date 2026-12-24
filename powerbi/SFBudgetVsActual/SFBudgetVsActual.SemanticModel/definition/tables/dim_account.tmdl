@@ -1,0 +1,54 @@
+table dim_account
+
+	column side
+		dataType: string
+		summarizeBy: none
+		sourceColumn: side
+
+	column character_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: character_code
+
+	column object_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: object_code
+
+	column character
+		dataType: string
+		summarizeBy: none
+		sourceColumn: character
+
+	column object
+		dataType: string
+		summarizeBy: none
+		sourceColumn: object
+
+	column account_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: account_group
+
+	column is_overtime
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: is_overtime
+
+	column account_key
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: account_key
+
+	partition dim_account = m
+		mode: import
+		source =
+				// dim_account: one row per side × character × object. Source: data\processed\dim_account.parquet
+				let
+				    Source  = Parquet.Document(File.Contents(DataFolder & "dim_account.parquet")),
+				    WithKey = Table.AddColumn(Source, "account_key",
+				                each [side] & "|" & [character_code] & "|" & [object_code], type text)
+				in
+				    WithKey
+

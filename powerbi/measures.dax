@@ -1,0 +1,86 @@
+// =============================================================================
+// DAX measure library: San Francisco General Fund, budget vs actual
+// Loaded into the native report (powerbi/SFBudgetVsActual/) by powerbi/build_pbip.py.
+// Every measure mirrors a SQL definition in sql/03_analysis (named in comments) and is
+// checked against it by powerbi/reconciliation/ (see KPI_RECONCILIATION_CHECKLIST.md).
+// The fact table already holds only General Fund operating lines (core scope), so the
+// measures don't repeat that filter.
+// Sign convention: Variance = Actual − Budget. Spending above budget is unfavourable;
+// revenue above budget is favourable.
+// =============================================================================
+
+
+// ---------------------------------------------------------------- [1 Base]
+Budget = SUM ( fact_gf_operating[budget_amount] )
+Actual = SUM ( fact_gf_operating[actual_amount] )
+Variance = [Actual] - [Budget]
+Variance % = DIVIDE ( [Variance], [Budget] )
+
+// ---------------------------------------------------------------- [2 Spending and revenue]
+// a01: spending_* and revenue_* columns.
+Spending Budget = CALCULATE ( [Budget], KEEPFILTERS ( fact_gf_operating[side] = "Spending" ) )
+Spending Actual = CALCULATE ( [Actual], KEEPFILTERS ( fact_gf_operating[side] = "Spending" ) )
+Spending Variance = [Spending Actual] - [Spending Budget]
+Spending Variance % = DIVIDE ( [Spending Variance], [Spending Budget] )
+Revenue Budget = CALCULATE ( [Budget], KEEPFILTERS ( fact_gf_operating[side] = "Revenue" ) )
+Revenue Actual = CALCULATE ( [Actual], KEEPFILTERS ( fact_gf_operating[side] = "Revenue" ) )
+Revenue Variance = [Revenue Actual] - [Revenue Budget]
+Revenue Variance % = DIVIDE ( [Revenue Variance], [Revenue Budget] )
+// Operating result = revenue − spending in this scope, before transfers (a01).
+Operating Result Actual = [Revenue Actual] - [Spending Actual]
+Operating Result Budget = [Revenue Budget] - [Spending Budget]
+
+// ---------------------------------------------------------------- [3 Year over year]
+// Fiscal years are whole numbers, so prior year = the same filters with fiscal_year − 1.
+Spending Actual PY =
+    VAR fy = SELECTEDVALUE ( dim_fiscal_year[fiscal_year] )
+    RETURN IF ( NOT ISBLANK ( fy ),
+        CALCULATE ( [Spending Actual], REMOVEFILTERS ( dim_fiscal_year ), dim_fiscal_year[fiscal_year] = fy - 1 ) )
+Spending YoY % = DIVIDE ( [Spending Actual] - [Spending Actual PY], [Spending Actual PY] )
+Revenue Actual PY =
+    VAR fy = SELECTEDVALUE ( dim_fiscal_year[fiscal_year] )
+    RETURN IF ( NOT ISBLANK ( fy ),
+        CALCULATE ( [Revenue Actual], REMOVEFILTERS ( dim_fiscal_year ), dim_fiscal_year[fiscal_year] = fy - 1 ) )
+Revenue YoY % = DIVIDE ( [Revenue Actual] - [Revenue Actual PY], [Revenue Actual PY] )
+
+// ---------------------------------------------------------------- [4 Overtime and personnel]
+// a05 / a06: overtime = object 'Overtime'; permanent salaries = 'Permanent Salaries - Misc'.
+Overtime Budget = CALCULATE ( [Spending Budget], KEEPFILTERS ( dim_account[is_overtime] = TRUE () ) )
+Overtime Actual = CALCULATE ( [Spending Actual], KEEPFILTERS ( dim_account[is_overtime] = TRUE () ) )
+Overtime Variance = [Overtime Actual] - [Overtime Budget]
+Overtime Variance % = DIVIDE ( [Overtime Variance], [Overtime Budget] )
+Permanent Salaries Variance =
+    CALCULATE ( [Spending Variance], KEEPFILTERS ( dim_account[object] = "Permanent Salaries - Misc" ) )
+// a10: personnel share of spending actuals.
+Personnel Share % =
+    DIVIDE ( CALCULATE ( [Spending Actual], KEEPFILTERS ( dim_account[account_group] = "Personnel" ) ), [Spending Actual] )
+
+// ---------------------------------------------------------------- [5 Department flags]
+// a02 flag rule: |variance| > 5% of budget AND > $1M.
+Variance Flag =
+    VAR b = [Spending Budget]
+    VAR v = [Spending Variance]
+    RETURN SWITCH ( TRUE (),
+        ISBLANK ( b ) && ISBLANK ( [Spending Actual] ), BLANK (),
+        b > 0 && ABS ( v ) > 1000000 && ABS ( DIVIDE ( v, b ) ) > 0.05, IF ( v > 0, "Over budget", "Under budget" ),
+        "Within tolerance" )
+Departments Over Budget =
+    COUNTROWS ( FILTER ( VALUES ( dim_department[department_code] ), [Variance Flag] = "Over budget" ) )
+Departments Under Budget =
+    COUNTROWS ( FILTER ( VALUES ( dim_department[department_code] ), [Variance Flag] = "Under budget" ) )
+Departments Within Tolerance =
+    COUNTROWS ( FILTER ( VALUES ( dim_department[department_code] ), [Variance Flag] = "Within tolerance" ) )
+// a07: years (with a budget) in which spending ran above budget.
+Years Over Budget =
+    COUNTROWS ( FILTER ( VALUES ( dim_fiscal_year[fiscal_year] ),
+        [Spending Budget] > 0 && [Spending Actual] > [Spending Budget] ) )
+Years Budgeted = COUNTROWS ( FILTER ( VALUES ( dim_fiscal_year[fiscal_year] ), [Spending Budget] > 0 ) )
+
+// ---------------------------------------------------------------- [6 Revenue forecasting]
+// a04: forecast error = actual ÷ budget − 1 per year; MAPE and bias average it across years.
+Revenue MAPE =
+    AVERAGEX ( FILTER ( VALUES ( dim_fiscal_year[fiscal_year] ), [Revenue Budget] > 0 ),
+        ABS ( DIVIDE ( [Revenue Actual], [Revenue Budget] ) - 1 ) )
+Revenue Bias =
+    AVERAGEX ( FILTER ( VALUES ( dim_fiscal_year[fiscal_year] ), [Revenue Budget] > 0 ),
+        DIVIDE ( [Revenue Actual], [Revenue Budget] ) - 1 )

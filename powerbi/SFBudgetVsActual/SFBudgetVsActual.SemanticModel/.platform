@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "SFBudgetVsActual"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c8ea7d8c-3e71-fe73-194a-9ab035825378"
+  }
+}

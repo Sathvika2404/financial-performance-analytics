@@ -1,0 +1,162 @@
+/// Home table for every report measure (see powerbi/measures.dax).
+table _Measures
+
+	measure Budget = SUM ( fact_gf_operating[budget_amount] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Base
+
+	measure Actual = SUM ( fact_gf_operating[actual_amount] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Base
+
+	measure Variance = [Actual] - [Budget]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Base
+
+	measure 'Variance %' = DIVIDE ( [Variance], [Budget] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Base
+
+	measure 'Spending Budget' = CALCULATE ( [Budget], KEEPFILTERS ( fact_gf_operating[side] = "Spending" ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Spending and revenue
+
+	measure 'Spending Actual' = CALCULATE ( [Actual], KEEPFILTERS ( fact_gf_operating[side] = "Spending" ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Spending and revenue
+
+	measure 'Spending Variance' = [Spending Actual] - [Spending Budget]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Spending and revenue
+
+	measure 'Spending Variance %' = DIVIDE ( [Spending Variance], [Spending Budget] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Spending and revenue
+
+	measure 'Revenue Budget' = CALCULATE ( [Budget], KEEPFILTERS ( fact_gf_operating[side] = "Revenue" ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Spending and revenue
+
+	measure 'Revenue Actual' = CALCULATE ( [Actual], KEEPFILTERS ( fact_gf_operating[side] = "Revenue" ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Spending and revenue
+
+	measure 'Revenue Variance' = [Revenue Actual] - [Revenue Budget]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Spending and revenue
+
+	measure 'Revenue Variance %' = DIVIDE ( [Revenue Variance], [Revenue Budget] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Spending and revenue
+
+	measure 'Operating Result Actual' = [Revenue Actual] - [Spending Actual]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Spending and revenue
+
+	measure 'Operating Result Budget' = [Revenue Budget] - [Spending Budget]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Spending and revenue
+
+	measure 'Spending Actual PY' =
+			VAR fy = SELECTEDVALUE ( dim_fiscal_year[fiscal_year] )
+			RETURN IF ( NOT ISBLANK ( fy ),
+			    CALCULATE ( [Spending Actual], REMOVEFILTERS ( dim_fiscal_year ), dim_fiscal_year[fiscal_year] = fy - 1 ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Year over year
+
+	measure 'Spending YoY %' = DIVIDE ( [Spending Actual] - [Spending Actual PY], [Spending Actual PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Year over year
+
+	measure 'Revenue Actual PY' =
+			VAR fy = SELECTEDVALUE ( dim_fiscal_year[fiscal_year] )
+			RETURN IF ( NOT ISBLANK ( fy ),
+			    CALCULATE ( [Revenue Actual], REMOVEFILTERS ( dim_fiscal_year ), dim_fiscal_year[fiscal_year] = fy - 1 ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Year over year
+
+	measure 'Revenue YoY %' = DIVIDE ( [Revenue Actual] - [Revenue Actual PY], [Revenue Actual PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Year over year
+
+	measure 'Overtime Budget' = CALCULATE ( [Spending Budget], KEEPFILTERS ( dim_account[is_overtime] = TRUE () ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Overtime and personnel
+
+	measure 'Overtime Actual' = CALCULATE ( [Spending Actual], KEEPFILTERS ( dim_account[is_overtime] = TRUE () ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Overtime and personnel
+
+	measure 'Overtime Variance' = [Overtime Actual] - [Overtime Budget]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Overtime and personnel
+
+	measure 'Overtime Variance %' = DIVIDE ( [Overtime Variance], [Overtime Budget] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Overtime and personnel
+
+	measure 'Permanent Salaries Variance' = CALCULATE ( [Spending Variance], KEEPFILTERS ( dim_account[object] = "Permanent Salaries - Misc" ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Overtime and personnel
+
+	measure 'Personnel Share %' = DIVIDE ( CALCULATE ( [Spending Actual], KEEPFILTERS ( dim_account[account_group] = "Personnel" ) ), [Spending Actual] )
+		formatString: 0.0%
+		displayFolder: Overtime and personnel
+
+	measure 'Variance Flag' =
+			VAR b = [Spending Budget]
+			VAR v = [Spending Variance]
+			RETURN SWITCH ( TRUE (),
+			    ISBLANK ( b ) && ISBLANK ( [Spending Actual] ), BLANK (),
+			    b > 0 && ABS ( v ) > 1000000 && ABS ( DIVIDE ( v, b ) ) > 0.05, IF ( v > 0, "Over budget", "Under budget" ),
+			    "Within tolerance" )
+		displayFolder: Department flags
+
+	measure 'Departments Over Budget' = COUNTROWS ( FILTER ( VALUES ( dim_department[department_code] ), [Variance Flag] = "Over budget" ) )
+		formatString: #,0
+		displayFolder: Department flags
+
+	measure 'Departments Under Budget' = COUNTROWS ( FILTER ( VALUES ( dim_department[department_code] ), [Variance Flag] = "Under budget" ) )
+		formatString: #,0
+		displayFolder: Department flags
+
+	measure 'Departments Within Tolerance' = COUNTROWS ( FILTER ( VALUES ( dim_department[department_code] ), [Variance Flag] = "Within tolerance" ) )
+		formatString: #,0
+		displayFolder: Department flags
+
+	measure 'Years Over Budget' =
+			COUNTROWS ( FILTER ( VALUES ( dim_fiscal_year[fiscal_year] ),
+			    [Spending Budget] > 0 && [Spending Actual] > [Spending Budget] ) )
+		formatString: #,0
+		displayFolder: Department flags
+
+	measure 'Years Budgeted' = COUNTROWS ( FILTER ( VALUES ( dim_fiscal_year[fiscal_year] ), [Spending Budget] > 0 ) )
+		formatString: #,0
+		displayFolder: Department flags
+
+	measure 'Revenue MAPE' =
+			AVERAGEX ( FILTER ( VALUES ( dim_fiscal_year[fiscal_year] ), [Revenue Budget] > 0 ),
+			    ABS ( DIVIDE ( [Revenue Actual], [Revenue Budget] ) - 1 ) )
+		formatString: 0.0%
+		displayFolder: Revenue forecasting
+
+	measure 'Revenue Bias' =
+			AVERAGEX ( FILTER ( VALUES ( dim_fiscal_year[fiscal_year] ), [Revenue Budget] > 0 ),
+			    DIVIDE ( [Revenue Actual], [Revenue Budget] ) - 1 )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Revenue forecasting
+
+	column Placeholder
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Placeholder
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Placeholder = text], {})
+				in
+				    Source
+

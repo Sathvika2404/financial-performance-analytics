@@ -1,0 +1,272 @@
+[
+  {
+    "id": "F01",
+    "label": "Spending Actual FY2019",
+    "measure": "Spending Actual",
+    "expected": 3851556635.88,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Spending Actual], dim_fiscal_year[fiscal_year] = 2019))"
+  },
+  {
+    "id": "F02",
+    "label": "Spending Budget FY2019",
+    "measure": "Spending Budget",
+    "expected": 3764927321.0,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Spending Budget], dim_fiscal_year[fiscal_year] = 2019))"
+  },
+  {
+    "id": "F03",
+    "label": "Revenue Actual FY2019",
+    "measure": "Revenue Actual",
+    "expected": 5822618748.49,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Revenue Actual], dim_fiscal_year[fiscal_year] = 2019))"
+  },
+  {
+    "id": "F04",
+    "label": "Revenue Variance % FY2019",
+    "measure": "Revenue Variance %",
+    "expected": 0.16238542477315598,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Revenue Variance %], dim_fiscal_year[fiscal_year] = 2019))"
+  },
+  {
+    "id": "F05",
+    "label": "Overtime Variance FY2019",
+    "measure": "Overtime Variance",
+    "expected": 13265147.42,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Overtime Variance], dim_fiscal_year[fiscal_year] = 2019))"
+  },
+  {
+    "id": "F06",
+    "label": "Spending Actual FY2022",
+    "measure": "Spending Actual",
+    "expected": 4412681424.75,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Spending Actual], dim_fiscal_year[fiscal_year] = 2022))"
+  },
+  {
+    "id": "F07",
+    "label": "Spending Budget FY2022",
+    "measure": "Spending Budget",
+    "expected": 4284792430.0,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Spending Budget], dim_fiscal_year[fiscal_year] = 2022))"
+  },
+  {
+    "id": "F08",
+    "label": "Revenue Actual FY2022",
+    "measure": "Revenue Actual",
+    "expected": 6184886418.19,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Revenue Actual], dim_fiscal_year[fiscal_year] = 2022))"
+  },
+  {
+    "id": "F09",
+    "label": "Revenue Variance % FY2022",
+    "measure": "Revenue Variance %",
+    "expected": 0.1553014616358359,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Revenue Variance %], dim_fiscal_year[fiscal_year] = 2022))"
+  },
+  {
+    "id": "F10",
+    "label": "Overtime Variance FY2022",
+    "measure": "Overtime Variance",
+    "expected": 107464005.09,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Overtime Variance], dim_fiscal_year[fiscal_year] = 2022))"
+  },
+  {
+    "id": "F11",
+    "label": "Spending Actual FY2026",
+    "measure": "Spending Actual",
+    "expected": 5344465468.5,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Spending Actual], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F12",
+    "label": "Spending Budget FY2026",
+    "measure": "Spending Budget",
+    "expected": 5265842098.0,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Spending Budget], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F13",
+    "label": "Revenue Actual FY2026",
+    "measure": "Revenue Actual",
+    "expected": 7396216818.74,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Revenue Actual], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F14",
+    "label": "Revenue Variance % FY2026",
+    "measure": "Revenue Variance %",
+    "expected": 0.13214763850168976,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Revenue Variance %], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F15",
+    "label": "Overtime Variance FY2026",
+    "measure": "Overtime Variance",
+    "expected": 46510199.27,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Overtime Variance], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F16",
+    "label": "Spending Variance % FY2026",
+    "measure": "Spending Variance %",
+    "expected": 0.014930825694500438,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Spending Variance %], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F17",
+    "label": "Operating Result Actual FY2026",
+    "measure": "Operating Result Actual",
+    "expected": 2051751350.24,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Operating Result Actual], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F18",
+    "label": "Overtime Variance, all years",
+    "measure": "Overtime Variance",
+    "expected": 501683087.81,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Overtime Variance]))"
+  },
+  {
+    "id": "F19",
+    "label": "Overtime Variance, Police, all years",
+    "measure": "Overtime Variance",
+    "expected": 225592756.54,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Overtime Variance], dim_department[department_code] = \"POL\"))"
+  },
+  {
+    "id": "F20",
+    "label": "Permanent Salaries Variance FY2026",
+    "measure": "Permanent Salaries Variance",
+    "expected": -85040975.63,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Permanent Salaries Variance], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F21",
+    "label": "Spending Variance, Public Health FY2026",
+    "measure": "Spending Variance",
+    "expected": 64085378.85,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Spending Variance], dim_fiscal_year[fiscal_year] = 2026, dim_department[department_code] = \"DPH\"))"
+  },
+  {
+    "id": "F22",
+    "label": "Spending Variance, Public Health, all years",
+    "measure": "Spending Variance",
+    "expected": 339602816.63,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Spending Variance], dim_department[department_code] = \"DPH\"))"
+  },
+  {
+    "id": "F23",
+    "label": "Personnel Share % FY2026",
+    "measure": "Personnel Share %",
+    "expected": 0.5674790353227258,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Personnel Share %], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F24",
+    "label": "Spending YoY % FY2026",
+    "measure": "Spending YoY %",
+    "expected": 0.0397953236665789,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Spending YoY %], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F25",
+    "label": "Departments Over Budget FY2026",
+    "measure": "Departments Over Budget",
+    "expected": 5.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Departments Over Budget], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F26",
+    "label": "Departments Under Budget FY2026",
+    "measure": "Departments Under Budget",
+    "expected": 4.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Departments Under Budget], dim_fiscal_year[fiscal_year] = 2026))"
+  },
+  {
+    "id": "F27",
+    "label": "Years Over Budget, Fire",
+    "measure": "Years Over Budget",
+    "expected": 8.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Years Over Budget], dim_department[department_code] = \"FIR\"))"
+  },
+  {
+    "id": "F28",
+    "label": "Revenue MAPE, Property Taxes",
+    "measure": "Revenue MAPE",
+    "expected": 0.089496,
+    "tolerance": 1e-06,
+    "kind": "pct6",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Revenue MAPE], dim_account[character] = \"Property Taxes\"))"
+  },
+  {
+    "id": "F29",
+    "label": "Revenue Bias, Property Taxes",
+    "measure": "Revenue Bias",
+    "expected": 0.089496,
+    "tolerance": 1e-06,
+    "kind": "pct6",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Revenue Bias], dim_account[character] = \"Property Taxes\"))"
+  },
+  {
+    "id": "F30",
+    "label": "Revenue Variance, Property Taxes, all years",
+    "measure": "Revenue Variance",
+    "expected": 1401926041.59,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Revenue Variance], dim_account[character] = \"Property Taxes\"))"
+  }
+]

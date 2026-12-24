@@ -1,0 +1,40 @@
+table dim_fiscal_year
+
+	column fiscal_year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+	column fiscal_year_label
+		dataType: string
+		summarizeBy: none
+		sourceColumn: fiscal_year_label
+		sortByColumn: fiscal_year
+
+	column start_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: start_date
+
+	column end_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: end_date
+
+	column is_pandemic_year
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: is_pandemic_year
+
+	partition dim_fiscal_year = m
+		mode: import
+		source =
+				// dim_fiscal_year: FY2019–FY2026. San Francisco's fiscal year runs July–June (FY2026 = Jul 2025–Jun 2026).
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "dim_fiscal_year.parquet")),
+				    Typed  = Table.TransformColumnTypes(Source, {{"fiscal_year", Int64.Type}, {"start_date", type date}, {"end_date", type date}})
+				in
+				    Typed
+

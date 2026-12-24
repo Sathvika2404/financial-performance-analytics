@@ -1,0 +1,38 @@
+table dim_department
+
+	column department_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: department_code
+
+	column department
+		dataType: string
+		summarizeBy: none
+		sourceColumn: department
+
+	column org_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: org_group
+
+	column first_fiscal_year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: first_fiscal_year
+
+	column last_fiscal_year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: last_fiscal_year
+
+	partition dim_department = m
+		mode: import
+		source =
+				// dim_department: latest name and organization group per department code.
+				// The department name already starts with its code (e.g. "POL Police").
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "dim_department.parquet")),
+				    Typed  = Table.TransformColumnTypes(Source, {{"first_fiscal_year", Int64.Type}, {"last_fiscal_year", Int64.Type}})
+				in
+				    Typed
+
