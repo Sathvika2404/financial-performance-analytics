@@ -1,0 +1,471 @@
+{
+  "passed": 69,
+  "total": 69,
+  "checks": [
+    {
+      "check": "Excel version",
+      "excel": "16.0 build 19127.0",
+      "pass": true
+    },
+    {
+      "check": "Refresh All reloads tblBudgetActual",
+      "excel": 15397,
+      "sql": "15,400 CSV rows minus all-zero lines",
+      "pass": true
+    },
+    {
+      "check": "no error values in any sheet",
+      "excel": [],
+      "pass": true
+    },
+    {
+      "check": "no functions missing from Excel 2019",
+      "excel": [],
+      "pass": true
+    },
+    {
+      "check": "FY2019 spending actual",
+      "excel": "3851556635.88",
+      "sql": 3851556635.88,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2019 spending vs budget %",
+      "excel": 0.02300955835104701,
+      "sql": 0.02301,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2019 revenue actual",
+      "excel": "5822618748.49",
+      "sql": 5822618748.49,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2019 revenue vs budget %",
+      "excel": 0.16238542477315576,
+      "sql": 0.162385,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2019 operating result",
+      "excel": "1971062112.61",
+      "sql": 1971062112.61,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2019 largest overspend department",
+      "excel": "DPH Public Health",
+      "sql": "DPH Public Health",
+      "pass": true
+    },
+    {
+      "check": "FY2019 largest overspend amount",
+      "excel": "72634160.78",
+      "sql": "72634160.78",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2020 spending actual",
+      "excel": "4195136207.02",
+      "sql": 4195136207.02,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2020 spending vs budget %",
+      "excel": 0.03937645666497791,
+      "sql": 0.039376,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2020 revenue actual",
+      "excel": "5465650356.89",
+      "sql": 5465650356.89,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2020 revenue vs budget %",
+      "excel": -0.01944527963453435,
+      "sql": -0.019445,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2020 operating result",
+      "excel": "1270514149.87",
+      "sql": 1270514149.87,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2020 largest overspend department",
+      "excel": "DPH Public Health",
+      "sql": "DPH Public Health",
+      "pass": true
+    },
+    {
+      "check": "FY2020 largest overspend amount",
+      "excel": "130217942.02",
+      "sql": "130217942.02",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2021 spending actual",
+      "excel": "4148908156.53",
+      "sql": 4148908156.53,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2021 spending vs budget %",
+      "excel": 0.01863883465858529,
+      "sql": 0.018639,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2021 revenue actual",
+      "excel": "5519430761.26",
+      "sql": 5519430761.26,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2021 revenue vs budget %",
+      "excel": 0.13647268004056579,
+      "sql": 0.136473,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2021 operating result",
+      "excel": "1370522604.73",
+      "sql": 1370522604.73,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2021 largest overspend department",
+      "excel": "DPH Public Health",
+      "sql": "DPH Public Health",
+      "pass": true
+    },
+    {
+      "check": "FY2021 largest overspend amount",
+      "excel": "47229851.21",
+      "sql": "47229851.21",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2022 spending actual",
+      "excel": "4412681424.75",
+      "sql": 4412681424.75,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2022 spending vs budget %",
+      "excel": 0.029847185561332035,
+      "sql": 0.029847,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2022 revenue actual",
+      "excel": "6184886418.19",
+      "sql": 6184886418.19,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2022 revenue vs budget %",
+      "excel": 0.1553014616358359,
+      "sql": 0.155301,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2022 operating result",
+      "excel": "1772204993.44",
+      "sql": 1772204993.44,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2022 largest overspend department",
+      "excel": "FIR Fire Department",
+      "sql": "FIR Fire Department",
+      "pass": true
+    },
+    {
+      "check": "FY2022 largest overspend amount",
+      "excel": "56414250.73",
+      "sql": "56414250.73",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2023 spending actual",
+      "excel": "4727380328.45",
+      "sql": 4727380328.45,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2023 spending vs budget %",
+      "excel": -0.004210982825588405,
+      "sql": -0.004211,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2023 revenue actual",
+      "excel": "6105715379.04",
+      "sql": 6105715379.04,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2023 revenue vs budget %",
+      "excel": -0.006261821978483906,
+      "sql": -0.006262,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2023 operating result",
+      "excel": "1378335050.59",
+      "sql": 1378335050.59,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2023 largest overspend department",
+      "excel": "DPW Public Works",
+      "sql": "DPW Public Works",
+      "pass": true
+    },
+    {
+      "check": "FY2023 largest overspend amount",
+      "excel": "63299572.56",
+      "sql": "63299572.56",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2024 spending actual",
+      "excel": "4865067540.04",
+      "sql": 4865067540.04,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2024 spending vs budget %",
+      "excel": 0.007030996124916866,
+      "sql": 0.007031,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2024 revenue actual",
+      "excel": "6266125800.44",
+      "sql": 6266125800.44,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2024 revenue vs budget %",
+      "excel": -0.011154526100924378,
+      "sql": -0.011155,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2024 operating result",
+      "excel": "1401058260.4",
+      "sql": 1401058260.4,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2024 largest overspend department",
+      "excel": "HSA Human Services Agency",
+      "sql": "HSA Human Services Agency",
+      "pass": true
+    },
+    {
+      "check": "FY2024 largest overspend amount",
+      "excel": "27791491.09",
+      "sql": "27791491.09",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2025 spending actual",
+      "excel": "5139920662.13",
+      "sql": 5139920662.13,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2025 spending vs budget %",
+      "excel": 0.02192201134478533,
+      "sql": 0.021922,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2025 revenue actual",
+      "excel": "6566633187.09",
+      "sql": 6566633187.09,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2025 revenue vs budget %",
+      "excel": 0.04083888110576628,
+      "sql": 0.040839,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2025 operating result",
+      "excel": "1426712524.96",
+      "sql": 1426712524.96,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2025 largest overspend department",
+      "excel": "DPH Public Health",
+      "sql": "DPH Public Health",
+      "pass": true
+    },
+    {
+      "check": "FY2025 largest overspend amount",
+      "excel": "82504583.06",
+      "sql": "82504583.06",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2026 spending actual",
+      "excel": "5344465468.5",
+      "sql": 5344465468.5,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2026 spending vs budget %",
+      "excel": 0.014930825694501548,
+      "sql": 0.014931,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2026 revenue actual",
+      "excel": "7396216818.74",
+      "sql": 7396216818.74,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2026 revenue vs budget %",
+      "excel": 0.1321476385016902,
+      "sql": 0.132148,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "FY2026 operating result",
+      "excel": "2051751350.24",
+      "sql": 2051751350.24,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "FY2026 largest overspend department",
+      "excel": "DPH Public Health",
+      "sql": "DPH Public Health",
+      "pass": true
+    },
+    {
+      "check": "FY2026 largest overspend amount",
+      "excel": "64085378.85",
+      "sql": "64085378.85",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "8-yr overtime budget",
+      "excel": "814504247",
+      "sql": "814504247.00",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "8-yr overtime actual",
+      "excel": "1316187334.81",
+      "sql": "1316187334.81",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "Police 8-yr overtime overrun",
+      "excel": "225592756.54",
+      "sql": "225592756.54",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "Public Health 8-yr variance",
+      "excel": "339602816.63",
+      "sql": "339602816.63",
+      "tolerance": 0.01,
+      "pass": true
+    },
+    {
+      "check": "Property tax MAPE",
+      "excel": 0.08949603761243291,
+      "sql": 0.089496,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "Property tax bias",
+      "excel": 0.08949603761243291,
+      "sql": 0.089496,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "PivotTables present",
+      "excel": 2,
+      "sql": 2,
+      "pass": true
+    },
+    {
+      "check": "slicers present",
+      "excel": 2,
+      "sql": 2,
+      "pass": true
+    },
+    {
+      "check": "native charts present",
+      "excel": 3,
+      "sql": ">= 3",
+      "pass": true
+    }
+  ]
+}
