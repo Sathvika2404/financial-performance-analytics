@@ -10,7 +10,7 @@
 To change the report, edit `power_query/*.m`, `measures.dax` or `build_pbip.py`, then run
 `python powerbi/build_pbip.py`. Don't save over the generated files from Desktop if you want to keep regenerating.
 
-## Option B: rebuild it by hand (recommended for learning)
+## Option B: build it by hand
 1. **Get data → Parquet** for the four files in `data/processed/`. In `fact_budget_actual`, filter
    `in_core_scope = TRUE`, keep the columns in `power_query/fact_gf_operating.m`, rename the query `fact_gf_operating`.
 2. Add a custom column `account_key = [side] & "|" & [character_code] & "|" & [object_code]` to the fact and to

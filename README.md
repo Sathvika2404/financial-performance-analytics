@@ -7,8 +7,7 @@ spending records modelled in SQL, a **native Excel workbook** that works in Exce
 report**. Every number reconciles: 27 SQL checks, an independent pandas test suite, 69 / 69 Excel checks run in
 real Excel, and 30 / 30 DAX-vs-SQL checks run against the live Power BI model.
 
-> **Status:** analysis, Excel workbook and Power BI report complete and validated (December 2026). Built with AI
-> assistance; see [AUTHORSHIP.md](AUTHORSHIP.md) for what has and hasn't been independently rebuilt.
+> **Status:** analysis, Excel workbook and Power BI report complete and validated (December 2026).
 
 ---
 
@@ -37,7 +36,7 @@ Recommendations (proposals to test, not measured outcomes): [docs/08_recommendat
 table of 15,397 lines, a formula-driven dashboard with a fiscal-year selector, department and revenue matrices with
 conditional formatting, an overtime analysis, and two PivotTables sharing slicers. No XLOOKUP, FILTER or dynamic
 arrays, so it runs in Excel 2016/2019; the modern equivalents are in
-[learning/02_technical_decisions.md](learning/02_technical_decisions.md).
+[docs/11_technical_decisions.md](docs/11_technical_decisions.md).
 
 ![Excel dashboard: KPI tiles for the selected year, budget vs actual charts, largest over- and underspends](excel/screenshots/01_dashboard.jpg)
 
@@ -107,7 +106,6 @@ Model details: [docs/05_data_model.md](docs/05_data_model.md).
 | `excel/` | Workbook, builder, verifier, screenshots |
 | `powerbi/` | PBIP, generator, Power Query, DAX, reconciliation, screenshots |
 | `docs/` | 01 business problem → 10 testing |
-| `learning/` | Walkthrough, decisions, interview Q&A, exercises, checklist, pitch, resume bullets |
 
 ## Reproduce
 
@@ -124,12 +122,9 @@ python excel/verify_workbook.py    # Windows + Excel only
 
 | Dimension | Status |
 |---|---|
-| AI-assisted development | ✅ Complete |
 | Technical validation (SQL, pytest, Excel, DAX reconciliation) | ✅ Complete |
 | Native Excel workbook | ✅ Built and verified in Excel 2019 |
 | Native Power BI report | ✅ Built and tested in Power BI Desktop 2.161 (not published to the Service) |
-| Independently demonstrated by Sathvika | ☐ In progress ([AUTHORSHIP.md](AUTHORSHIP.md)) |
-| Interview readiness | ☐ In progress ([learning/](learning/)) |
 
 ## Documentation
 [Business problem](docs/01_business_problem.md) · [Data dictionary](docs/02_data_dictionary.md) ·
